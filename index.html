@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kingz Auto Care | Auto Repair Shop in Mesquite, TX</title>
+<meta name="description" content="Mesquite auto repair on Gus Thomasson Rd. Engine and transmission rebuilds, German and performance work, oil changes, tires, alignment and brakes. Walk-ins welcome. (469) 206-6834.">
+<!-- MOCKUP: keeps this preview out of Google. Delete this line when the client approves the site. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/vehicles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Kingz Auto Care","telephone":"+1-469-206-6834","email":"Kingzauto5151@gmail.com",
+"address":{"@type":"PostalAddress","streetAddress":"5151 Gus Thomasson Rd","addressLocality":"Mesquite","addressRegion":"TX","postalCode":"75150","addressCountry":"US"},
+"geo":{"@type":"GeoCoordinates","latitude":32.8325512,"longitude":-96.6574017},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"15:00"}],
+"areaServed":["Mesquite","Garland","Dallas","Balch Springs","Sunnyvale"],"sameAs":["https://www.facebook.com/kingzautocare"]}
+</script>
+</head>
+<body>
+
+<!-- Engine-start loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <svg viewBox="0 0 200 120" class="loader-tach">
+      <path d="M20 108A82 82 0 0 1 180 108" fill="none" stroke="#23262c" stroke-width="12"/>
+      <path class="loader-arc" d="M20 108A82 82 0 0 1 180 108" fill="none" stroke="#ffd21a" stroke-width="12" pathLength="100"/>
+      <path d="M156 50A82 82 0 0 1 180 108" fill="none" stroke="#e01b2f" stroke-width="12"/>
+      <g class="loader-needle"><path d="M100 105L30 108L100 111Z" fill="#fff"/></g>
+      <rect x="92" y="100" width="16" height="16" fill="#fff"/>
+    </svg>
+    <p class="mono">Starting engine</p>
+  </div>
+</div>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="header">
+  <div class="topbar mono">
+    <div class="wrap topbar-row">
+      <a href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">5151 Gus Thomasson Rd, Mesquite, TX 75150</a>
+      <span class="status" data-status><i></i><span>Mon–Sat 8 AM–10 PM · Sun 11 AM–3 PM</span></span>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="Kingz Auto Care, home">
+        <span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span>
+        <span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-yellow head-call" href="tel:+14692066834"><svg class="ico" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span class="head-call-num">(469) 206-6834</span></a>
+      <button class="shift" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 7V25M16 7V25M25 7V16M7 16H25" fill="none" stroke="currentColor" stroke-width="2"/><rect class="knob" x="3.5" y="3.5" width="7" height="7"/></svg>
+        <span class="mono shift-label">Menu</span>
+      </button>
+    </div>
+  </div>
+  <i class="scroll-rpm" id="rpm" aria-hidden="true"></i>
+</header>
+
+<!-- Garage-door menu: a roller shutter drops, each link is a service bay -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" inert>
+  <div class="menu-slats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="menu-body wrap">
+    <div class="menu-head">
+      <span class="mono">Pick a bay</span>
+      <button type="button" class="menu-close mono" id="menuClose">Close ✕</button>
+    </div>
+    <nav class="menu-bays">
+      <a href="#about"><em>Bay 01</em><b>About us</b></a>
+      <a href="#services"><em>Bay 02</em><b>Services</b></a>
+      <a href="#why"><em>Bay 03</em><b>Why Kingz</b></a>
+      <a href="#process"><em>Bay 04</em><b>Our process</b></a>
+      <a href="#reviews"><em>Bay 05</em><b>Reviews</b></a>
+      <a href="#areas"><em>Bay 06</em><b>Service areas</b></a>
+      <a href="#faq"><em>Bay 07</em><b>FAQs</b></a>
+      <a href="#contact"><em>Bay 08</em><b>Contact &amp; hours</b></a>
+    </nav>
+    <div class="menu-foot">
+      <a class="btn btn-yellow" href="tel:+14692066834">Call (469) 206-6834</a>
+      <a class="btn btn-line" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div class="hero-sky" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="pill mono"><i class="blink"></i>Walk-ins welcome · Mesquite, TX</p>
+      <h1><span class="h1-name">Kingz Auto Care</span> <span class="h1-main" data-split>Mesquite auto repair that gets you back on the road</span></h1>
+      <p class="lead">Engine and transmission rebuilds, German and performance work, quick oil changes, tires, alignment and brakes. All under one roof on Gus Thomasson Rd.</p>
+      <div class="actions">
+        <a class="btn btn-yellow btn-xl" href="tel:+14692066834"><svg class="ico" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>(469) 206-6834</a>
+        <a class="btn btn-line btn-xl" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Get directions <span class="arrow">→</span></a>
+      </div>
+    </div>
+    <a class="hero-score" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">
+      <b data-count="4.8" data-decimals="1">4.8</b>
+      <span><span class="stars" style="--v:96%" aria-label="4.8 out of 5 stars"></span><span class="mono"><span data-count="788">788</span> Google reviews</span></span>
+    </a>
+  </div>
+
+  <!-- The real shop; photo cars drive in from the left, park, flash their lights and drive on -->
+  <div class="stage" id="heroStage">
+    <img class="stage-photo" src="assets/img/shop-exterior.webp" alt="" width="1200" height="900">
+    <div class="stage-shade"></div>
+    <div class="car-rig" id="heroCar" aria-hidden="true"></div>
+    <div class="stage-ui">
+      <span class="mono car-name" id="heroName" aria-live="off">BMW 7 Series</span>
+      <button type="button" class="switch mono" id="heroLights" aria-pressed="true"><i></i>Headlights</button>
+    </div>
+  </div>
+</section>
+
+<!-- 2. TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-row" data-marquee>
+    <span>Engine rebuilds</span><span>Transmissions</span><span>German engineering</span><span>Performance parts</span><span>Oil change</span><span>Alignment</span><span>New &amp; used tires</span><span>Brakes</span><span>Coolant flush</span><span>Suspension</span><span>Body work</span>
+  </div>
+  <div class="tread"></div>
+</div>
+
+<!-- 3. ABOUT -->
+<section class="section light" id="about">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">About us</span><span>01 — Who we are</span></div>
+    <div class="split-grid">
+      <div>
+        <h2 data-split>Your neighborhood one-stop auto shop</h2>
+        <p class="lead" data-reveal>Kingz Auto Care is a full-service repair shop at 5151 Gus Thomasson Rd in Mesquite. We work on all makes and models, from a quick oil change to a complete engine or transmission rebuild.</p>
+        <p data-reveal>Drive in, tell us what the car is doing, and we explain what it needs before the work starts. Google reviewers mention fast service, fair prices and clear explanations, and some name Tony for customer service.</p>
+        <ul class="ticks" data-reveal>
+          <li>All makes and models</li><li>German vehicles</li><li>Performance work</li><li>Open 7 days a week</li>
+        </ul>
+        <div class="actions" data-reveal><a class="btn btn-dark" href="#services">See our services <span class="arrow">→</span></a></div>
+      </div>
+      <figure class="frame" data-reveal="wipe">
+        <img src="assets/img/shop-exterior.webp" alt="Kingz Auto Care service bays on Gus Thomasson Rd in Mesquite" width="1200" height="900" loading="lazy" data-photo>
+        <div class="frame-art" aria-hidden="true">
+          <svg viewBox="0 0 400 300">
+            <g fill="none" stroke="#ffd21a" stroke-width="3">
+              <g class="gear g1" transform="translate(150 130)"><g class="turn"><circle r="62" stroke-width="16" stroke-dasharray="20 19"/><circle r="48"/><circle r="14"/><path d="M0 -48V-14M0 48V14M-48 0H-14M48 0H14"/></g></g>
+              <g class="gear g2" transform="translate(264 188)"><g class="turn rev"><circle r="42" stroke="#e01b2f" stroke-width="14" stroke-dasharray="17 16"/><circle r="30" stroke="#e01b2f"/><circle r="9" stroke="#e01b2f"/></g></g>
+            </g>
+          </svg>
+        </div>
+        <figcaption class="mono">5151 Gus Thomasson Rd</figcaption>
+      </figure>
+    </div>
+
+    <!-- Dashboard gauges -->
+    <div class="gauges">
+      <div class="gauge" data-gauge="0.96"><div class="dial"></div><b><span data-count="4.8" data-decimals="1">4.8</span></b><span class="mono">Google rating</span></div>
+      <div class="gauge" data-gauge="0.79"><div class="dial"></div><b><span data-count="788">788</span></b><span class="mono">Google reviews</span></div>
+      <div class="gauge" data-gauge="0.58"><div class="dial"></div><b><span data-count="14">14</span><small>hrs</small></b><span class="mono">Open Mon–Sat</span></div>
+      <div class="gauge" data-gauge="1"><div class="dial"></div><b><span data-count="7">7</span><small>days</small></b><span class="mono">Every week</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. SERVICES -->
+<section class="section dark" id="services">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Our services</span><span>02 — What we fix</span></div>
+    <div class="head-row">
+      <h2 data-split>Everything your car needs under one roof</h2>
+      <p data-reveal>Not sure which one you need? Call and describe the noise, light or shake. We will point you to the right service.</p>
+    </div>
+    <div class="services">
+      <article class="svc" data-reveal data-service="Engine repair or rebuild" style="--fx:62%;--fy:40%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-bmw5.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-piston" viewBox="0 0 64 64"><path d="M8 28H56V56H8Z"/><g class="p p1"><path d="M13 14H23V24H13ZM18 24V40"/></g><g class="p p2"><path d="M27 14H37V24H27ZM32 24V40"/></g><g class="p p3"><path d="M41 14H51V24H41ZM46 24V40"/></g><path d="M12 46H52"/></svg>
+        <h3>Engine repair &amp; rebuilds</h3><p>Diagnosis, repair and full rebuilds when the engine needs more than a part.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Transmission repair or rebuild" style="--fx:50%;--fy:68%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-lift.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-gears" viewBox="0 0 64 64"><g transform="translate(24 26)"><g class="turn"><circle r="14" stroke-width="7" stroke-dasharray="5 6"/><circle r="9"/><circle r="3"/></g></g><g transform="translate(44 44)"><g class="turn rev"><circle r="10" stroke-width="6" stroke-dasharray="4 4"/><circle r="6"/><circle r="2"/></g></g></svg>
+        <h3>Transmission repair &amp; rebuilds</h3><p>Slipping, hard shifts or no gear at all. Repair or rebuild.</p>
+      </article>
+      <article class="svc" data-reveal data-service="General auto repair" style="--fx:50%;--fy:44%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-exterior.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-wrench" viewBox="0 0 64 64"><g class="wn"><path d="M40 10a12 12 0 0 0-11 16L10 45a6 6 0 0 0 9 9l19-19a12 12 0 0 0 16-14l-8 8-9-2-2-9 8-8a12 12 0 0 0-3 0Z"/></g></svg>
+        <h3>Complete auto repair</h3><p>All makes and models, from warning lights to worn parts.</p>
+      </article>
+      <article class="svc" data-reveal data-service="German vehicle service" style="--fx:19%;--fy:54%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-bmw7.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-steer" viewBox="0 0 64 64"><g transform="translate(32 32)"><g class="s"><circle r="22"/><circle r="6"/><path d="M-22 0H-6M6 0H22M0 6V22"/></g></g></svg>
+        <h3>German vehicles</h3><p>German engineering, handled by a shop that works on it.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Performance work" style="--fx:74%;--fy:56%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-a6.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-tach" viewBox="0 0 64 64"><path d="M8 46A24 24 0 0 1 56 46M12 34l5 3M32 22v6M52 34l-5 3M18 54H46"/><g transform="translate(32 46)"><path class="n" d="M0 0L-18 0" stroke="#e01b2f" stroke-width="3"/></g></svg>
+        <h3>Performance work &amp; parts</h3><p>Upgrades and performance parts for drivers who want more.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Oil change" style="--fx:80%;--fy:28%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-bays.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-oil" viewBox="0 0 64 64"><path d="M10 30H36L44 36L56 24L58 28L46 46V50H10ZM18 30V22H30V30M20 22V18H28M10 36H4V46H10"/><path class="drop" d="M57 32c3 5 4 6 4 8a3 3 0 0 1-6 0c0-2 1-3 2-8Z" fill="#ffd21a" stroke="none"/></svg>
+        <h3>Quick oil changes</h3><p>Walk in, no appointment needed.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Wheel alignment" style="--fx:53%;--fy:69%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-gle.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-align" viewBox="0 0 64 64"><g class="wl"><path d="M12 12H22V52H12Z"/></g><g class="wr"><path d="M42 12H52V52H42Z"/></g><path class="laser" d="M32 4V60" stroke="#e01b2f" stroke-dasharray="4 4"/><path d="M22 32H42"/></svg>
+        <h3>Wheel alignment</h3><p>Straight steering and even tire wear.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Tires or tire repair" style="--fx:56%;--fy:69%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-sclass.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-tire" viewBox="0 0 64 64"><g transform="translate(32 30)"><g class="turn"><circle r="23"/><circle r="23" stroke-width="5" stroke-dasharray="4 5"/><circle r="13"/><path d="M0 -13V13M-13 0H13M-9 -9L9 9M9 -9L-9 9"/></g></g><path class="ground" d="M4 59H60" stroke-dasharray="8 6"/></svg>
+        <h3>New &amp; used tires, repair</h3><p>New tires, quality used tires and flat repair.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Brakes or brake fluid flush" style="--fx:58%;--fy:64%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-es.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-brake" viewBox="0 0 64 64"><g transform="translate(30 32)"><g class="turn"><circle r="22"/><circle r="8"/><circle r="15" stroke-width="4" stroke-dasharray="3 9"/></g></g><path class="cal" d="M42 13a27 27 0 0 1 0 38l-7-7a17 17 0 0 0 0-24Z" fill="#e01b2f" stroke="#e01b2f"/></svg>
+        <h3>Brakes &amp; fluid flush</h3><p>Pads, rotors and brake fluid so the car stops the way it should.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Coolant flush" style="--fx:81%;--fy:56%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-eclass.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-cool" viewBox="0 0 64 64"><path d="M24 8H34V38a12 12 0 1 1-10 0Z"/><path class="lvl" d="M29 46V20" stroke="#e01b2f" stroke-width="4"/><circle cx="29" cy="48" r="6" fill="#e01b2f" stroke="none"/><path d="M40 14H48M40 22H46M40 30H48"/></svg>
+        <h3>Coolant flush</h3><p>Help your engine hold its temperature through a Texas summer.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Suspension or steering" style="--fx:49%;--fy:56%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-q7.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-spring" viewBox="0 0 64 64"><path class="top" d="M16 8H48"/><path class="coil" d="M20 14L44 20L20 28L44 36L20 44L44 50"/><path d="M16 56H48"/></svg>
+        <h3>Suspension &amp; steering</h3><p>Tie rods, front-end parts and the clunks that come with them.</p>
+      </article>
+      <article class="svc" data-reveal data-service="Body work" style="--fx:30%;--fy:50%">
+        <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-gls.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
+        <svg class="svc-ico a-spray" viewBox="0 0 64 64"><path d="M8 20H34V32H8ZM18 32L14 54H24L28 32M34 23H40V29H34M14 20V12H26V20"/><g class="spray" stroke="#ffd21a"><path d="M44 26H52M44 20L52 15M44 32L52 37M55 26H60M55 13L59 11M55 39L59 41"/></g></svg>
+        <h3>Body work</h3><p>Dents and damage handled in the same shop as your repairs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NIGHT TRAFFIC -->
+<section class="traffic" id="traffic" aria-label="All makes and models welcome">
+  <div class="city" aria-hidden="true"></div>
+  <p class="traffic-title">All makes. <em>All models.</em></p>
+  <div class="lanes" aria-hidden="true">
+    <div class="lane-far"><div class="car-rig" data-traffic="0.17"></div><div class="car-rig" data-traffic="0.17"></div></div>
+    <div class="lane-near"><div class="car-rig" data-traffic="0.31"></div><div class="car-rig" data-traffic="0.31"></div></div>
+  </div>
+</section>
+
+<!-- 5. WHY CHOOSE US: car on a lift -->
+<section class="section steel" id="why">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Why choose us</span><span>03 — The Kingz difference</span></div>
+    <h2 data-split>Up on the lift. Nothing hidden.</h2>
+    <div class="lift-grid">
+      <div class="lift" id="lift" aria-hidden="true">
+        <div class="lift-readout mono">Lift height <b id="liftPct">0%</b></div>
+        <div class="post post-l"></div><div class="post post-r"></div>
+        <div class="lift-shadow" id="liftShadow"></div>
+        <div class="lift-car" id="liftCar">
+          <div class="car-rig" id="liftRig"></div>
+          <div class="arm"></div>
+          <i class="spot" style="left:82%;top:52%" data-spot="0"></i>
+          <i class="spot" style="left:72.3%;top:77%" data-spot="1"></i>
+          <i class="spot" style="left:50%;top:53%" data-spot="2"></i>
+          <i class="spot" style="left:15.4%;top:75%" data-spot="3"></i>
+        </div>
+        <div class="lift-floor"></div>
+      </div>
+      <ol class="reasons">
+        <li data-reason="0" data-reveal><span class="mono">01 · Under the hood</span><h3>German &amp; performance specialists</h3><p>Engines, transmissions and performance parts, including German builds.</p></li>
+        <li data-reason="1" data-reveal><span class="mono">02 · At the wheel</span><h3>Quick oil changes</h3><p>Drop by for an oil change without booking days ahead.</p></li>
+        <li data-reason="2" data-reveal><span class="mono">03 · At the door</span><h3>Walk-ins welcome</h3><p>Open early to late: 8 AM to 10 PM, Monday to Saturday, and Sunday too.</p></li>
+        <li data-reason="3" data-reveal><span class="mono">04 · Bumper to bumper</span><h3>One-stop shop</h3><p>Repairs, tires, alignment and body work without moving your car between businesses.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PROCESS: scroll drives the car through four stops -->
+<section class="process" id="process">
+  <div class="process-pin">
+    <div class="wrap">
+      <div class="rule mono"><span class="label">Our process</span><span>04 — Drive in, drive out</span></div>
+      <h2 data-split>Four stops from problem to fixed</h2>
+    </div>
+    <ol class="stops" id="stops">
+      <li><b>01</b><h3>Drive in</h3><p>Walk in during opening hours or call ahead. Tell us what you are hearing or feeling.</p></li>
+      <li><b>02</b><h3>Inspect &amp; explain</h3><p>We check the car and walk you through what it needs in plain words.</p></li>
+      <li><b>03</b><h3>Repair</h3><p>Once you give the go-ahead, the work starts.</p></li>
+      <li><b>04</b><h3>Drive out</h3><p>Pay by card or phone, collect your keys and get back on the road.</p></li>
+    </ol>
+    <div class="highway" aria-hidden="true">
+      <div class="lane" id="lane"></div>
+      <div class="drive-car car-rig" id="processCar"></div>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="processBar"></i></div>
+  </div>
+</section>
+
+<!-- 7. GERMAN & PERFORMANCE: showroom -->
+<section class="section dark perf" id="performance">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Speciality</span><span>05 — German &amp; performance</span></div>
+    <div class="perf-grid">
+      <div>
+        <h2 data-split>Built for drivers who notice the difference</h2>
+        <p class="lead" data-reveal>From a daily German sedan to a family SUV, bring it in for engine, transmission and performance work. Pick a car, switch its lights on and give it a rev.</p>
+        <div class="actions" data-reveal><a class="btn btn-yellow" href="tel:+14692066834">Talk about your car <span class="arrow">→</span></a></div>
+      </div>
+      <div class="tach" id="tach" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <circle cx="200" cy="200" r="188" fill="#08090b" stroke="#2a2e35" stroke-width="3"/>
+          <g id="ticks"></g>
+          <path d="M335 121A157 157 0 0 1 311 311" fill="none" stroke="#e01b2f" stroke-width="12"/>
+          <text x="200" y="270" text-anchor="middle" class="tach-gear">KINGZ</text>
+          <text x="200" y="300" text-anchor="middle" class="tach-unit">RPM × 1000</text>
+          <g transform="translate(200 200)"><g id="needle" transform="rotate(180)"><path d="M-30 -5L150 -1.5L150 1.5L-30 5Z" fill="#ffd21a"/></g><circle r="20" fill="#14161a" stroke="#ffd21a" stroke-width="3"/></g>
+        </svg>
+        <div class="shiftlights" id="shiftlights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="showroom" id="showroom">
+    <div class="spotlights" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="car-rig" id="showCar" aria-hidden="true"></div>
+  </div>
+  <div class="wrap">
+    <div class="picker" role="group" aria-label="Choose a car">
+      <button type="button" data-pick="bmw7" aria-pressed="true">BMW 7 Series</button>
+      <button type="button" data-pick="bmw5" aria-pressed="false">BMW 5 Series</button>
+      <button type="button" data-pick="sclass" aria-pressed="false">Mercedes S-Class</button>
+      <button type="button" data-pick="a8" aria-pressed="false">Audi A8</button>
+      <button type="button" data-pick="q7" aria-pressed="false">Audi Q7</button>
+      <button type="button" data-pick="gle" aria-pressed="false">Mercedes GLE</button>
+    </div>
+    <div class="controls">
+      <button type="button" class="switch mono" id="showLights" aria-pressed="true"><i></i>Headlights</button>
+      <button type="button" class="switch mono" id="showHazard" aria-pressed="false"><i></i>Hazards</button>
+      <button type="button" class="switch mono" id="showBrake" aria-pressed="false"><i></i>Brake lights</button>
+      <button type="button" class="btn btn-line" id="showRev">Rev engine</button>
+    </div>
+    <p class="mono legal">Vehicle pictures are for illustration. Kingz Auto Care is not affiliated with these brands.</p>
+  </div>
+</section>
+
+<!-- 8. SHOP PHOTOS (removes itself if no photos are in assets/img) -->
+<section class="section light gallery" id="gallery">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Inside the shop</span><span>06 — Real photos</span></div>
+    <h2 data-split>See where your car goes</h2>
+  </div>
+  <div class="film">
+    <figure><img src="assets/img/shop-lift.webp" alt="Vehicle raised on a lift in the workshop" width="900" height="675" loading="lazy" data-photo><figcaption class="mono">Workshop</figcaption></figure>
+    <figure><img src="assets/img/shop-lobby.webp" alt="Customer waiting area at Kingz Auto Care" width="900" height="675" loading="lazy" data-photo><figcaption class="mono">Waiting area</figcaption></figure>
+    <figure><img src="assets/img/shop-bays.webp" alt="Tune-up and oil service bays at Kingz Auto Care" width="800" height="600" loading="lazy" data-photo><figcaption class="mono">Service bays</figcaption></figure>
+  </div>
+</section>
+
+<!-- 9. REVIEWS -->
+<section class="section yellow" id="reviews">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Reviews</span><span>07 — What drivers say</span></div>
+    <div class="review-grid">
+      <div class="score" data-reveal>
+        <b data-count="4.8" data-decimals="1">4.8</b>
+        <span class="stars" style="--v:96%" aria-label="4.8 out of 5 stars"></span>
+        <p><span data-count="788">788</span> reviews on Google</p>
+        <a class="btn btn-dark" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Read them on Google <span class="arrow">→</span></a>
+      </div>
+      <div class="review-cards">
+        <figure class="quote" data-reveal>
+          <blockquote>“Tony had great customer service and the mechanics did a great job”</blockquote>
+          <figcaption class="mono">Matthew · Google review</figcaption>
+        </figure>
+        <article class="theme" data-reveal><b>Fast service</b><p>Reviewers describe getting in and out quickly, including alignments and parts delivered the same visit.</p></article>
+        <article class="theme" data-reveal><b>Fair prices</b><p>Pricing on alignments and other services comes up as a reason people recommend the shop.</p></article>
+        <article class="theme" data-reveal><b>Clear explanations</b><p>Customers say the team took time to explain what their brakes, tires and other parts needed.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. SERVICE AREAS -->
+<section class="section dark" id="areas">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Service areas</span><span>08 — Where we serve</span></div>
+    <div class="areas-grid">
+      <div>
+        <h2 data-split>Serving Mesquite and the towns around it</h2>
+        <p data-reveal>Our shop is on Gus Thomasson Rd, a short drive for East Dallas County drivers.</p>
+        <ul class="area-list">
+          <li data-area="mesquite" class="is-on" data-reveal><button type="button"><b>Mesquite</b><span class="mono">Home base</span></button></li>
+          <li data-area="garland" data-reveal><button type="button"><b>Garland</b><span class="mono">North</span></button></li>
+          <li data-area="dallas" data-reveal><button type="button"><b>Dallas</b><span class="mono">West</span></button></li>
+          <li data-area="balch" data-reveal><button type="button"><b>Balch Springs</b><span class="mono">South</span></button></li>
+          <li data-area="sunnyvale" data-reveal><button type="button"><b>Sunnyvale</b><span class="mono">East</span></button></li>
+        </ul>
+      </div>
+      <div class="radar" data-reveal="fade">
+        <svg viewBox="0 0 600 520" role="img" aria-label="Sketch map of the areas served around the shop in Mesquite">
+          <g class="streets">
+            <path d="M0 90H600M0 200H600M0 330H600M0 440H600M80 0V520M200 0V520M420 0V520M520 0V520"/>
+            <path d="M0 500L600 40M0 20L600 420" class="diag"/>
+          </g>
+          <g class="rings" fill="none"><circle cx="310" cy="262" r="70"/><circle cx="310" cy="262" r="140"/><circle cx="310" cy="262" r="215"/></g>
+          <path class="route" data-route="garland" d="M310 262L310 200L250 200L250 78"/>
+          <path class="route" data-route="dallas" d="M310 262L200 262L200 300L80 300"/>
+          <path class="route" data-route="balch" d="M310 262L310 330L230 330L230 450"/>
+          <path class="route" data-route="sunnyvale" d="M310 262L420 262L420 200L520 200"/>
+          <path class="route" data-route="mesquite" d="M310 262L420 262L420 400L350 400L350 262L310 262"/>
+          <g class="town" data-town="garland" transform="translate(250 78)"><rect x="-7" y="-7" width="14" height="14"/><text y="-18">Garland</text></g>
+          <g class="town" data-town="dallas" transform="translate(80 300)"><rect x="-7" y="-7" width="14" height="14"/><text y="32">Dallas</text></g>
+          <g class="town" data-town="balch" transform="translate(230 450)"><rect x="-7" y="-7" width="14" height="14"/><text y="34">Balch Springs</text></g>
+          <g class="town" data-town="sunnyvale" transform="translate(500 200)"><rect x="13" y="-7" width="14" height="14"/><text y="-18" x="14">Sunnyvale</text></g>
+          <g transform="translate(310 262)" class="home"><rect class="pulse" x="-20" y="-20" width="40" height="40"/><rect x="-16" y="-16" width="32" height="32"/><text y="7" class="k">K</text></g>
+          <g id="miniCar"><rect class="ping" x="-9" y="-9" width="18" height="18" fill="none" stroke="#ffd21a" stroke-width="2"/><rect x="-6" y="-6" width="12" height="12" fill="#fff" transform="rotate(45)"/></g>
+        </svg>
+        <p class="mono radar-note">Sketch map, not to scale</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. AMENITIES -->
+<section class="amenities" aria-label="Shop amenities">
+  <div class="wrap amen-row">
+    <div data-reveal><svg viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><path d="M10 7v8h6l3 5M10 11h5M7 11a6 6 0 1 0 7 9"/></svg><b>Wheelchair accessible</b><span>Entrance, parking and restroom</span></div>
+    <div data-reveal><svg viewBox="0 0 24 24"><path d="M4 3H20V21H4ZM9 17V7H13a3 3 0 0 1 0 6H9"/></svg><b>On-site parking</b><span>Park right at the shop</span></div>
+    <div data-reveal><svg viewBox="0 0 24 24"><path d="M3 6H21V18H3ZM3 10H21M7 15H11"/></svg><b>Cards &amp; mobile pay</b><span>Credit, debit and NFC</span></div>
+    <div data-reveal><svg viewBox="0 0 24 24"><path d="M3 4H15V13H8L3 17ZM18 9H21V20L17 17H11V16"/></svg><b>Language assistance</b><span>Ask us when you arrive</span></div>
+  </div>
+</section>
+
+<!-- 12. FAQ -->
+<section class="section light" id="faq">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">FAQs</span><span>09 — Good to know</span></div>
+    <div class="faq-grid">
+      <div class="faq-side">
+        <h2 data-split>Questions before you drive over</h2>
+        <p data-reveal>Still unsure? One call is the fastest way to get an answer.</p>
+        <div class="actions" data-reveal><a class="btn btn-dark" href="tel:+14692066834">(469) 206-6834</a></div>
+      </div>
+      <div class="faqs">
+        <details data-reveal open><summary>Do I need an appointment?</summary><div><p>No. Walk-ins are welcome. You can also call ahead if you want to check how busy the shop is.</p></div></details>
+        <details data-reveal><summary>What are your opening hours?</summary><div><p>Monday to Saturday, 8 AM to 10 PM. Sunday, 11 AM to 3 PM.</p></div></details>
+        <details data-reveal><summary>Do you work on German cars?</summary><div><p>Yes. German vehicles and performance work are part of what we do, alongside all other makes and models.</p></div></details>
+        <details data-reveal><summary>Can you rebuild an engine or transmission?</summary><div><p>Yes, we do both repairs and rebuilds. Call with your year, make, model and the symptoms.</p></div></details>
+        <details data-reveal><summary>Do you sell used tires?</summary><div><p>We offer new and used tires, plus tire repair. Call with your tire size to check what is available.</p></div></details>
+        <details data-reveal><summary>How much is an oil change?</summary><div><p>It depends on your vehicle and oil type. Call for today’s price, and check our <a href="https://www.groupon.com/deals/kingz-auto-care-1" target="_blank" rel="noopener">Groupon page</a> for current deals.</p></div></details>
+        <details data-reveal><summary>How can I pay?</summary><div><p>Credit cards, debit cards and tap-to-pay on your phone.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. CONTACT, HOURS, MAP -->
+<section class="section dark" id="contact">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Contact us</span><span>10 — Find the shop</span></div>
+    <h2 data-split>Tell us what your car is doing</h2>
+    <div class="contact-grid">
+      <form class="form" id="form" data-reveal>
+        <label><span>Your name</span><input name="name" autocomplete="name" required></label>
+        <label><span>Phone number</span><input name="phone" type="tel" autocomplete="tel" required></label>
+        <label><span>Vehicle (year, make, model)</span><input name="vehicle"></label>
+        <label><span>Service</span><select name="service" id="serviceSelect">
+          <option>Not sure yet</option><option>Engine repair or rebuild</option><option>Transmission repair or rebuild</option><option>General auto repair</option><option>German vehicle service</option><option>Performance work</option><option>Oil change</option><option>Wheel alignment</option><option>Tires or tire repair</option><option>Brakes or brake fluid flush</option><option>Coolant flush</option><option>Suspension or steering</option><option>Body work</option>
+        </select></label>
+        <label class="full"><span>What is happening?</span><textarea name="message" rows="3"></textarea></label>
+        <div class="full actions">
+          <button class="btn btn-yellow" type="submit" value="sms">Send as text <span class="arrow">→</span></button>
+          <button class="btn btn-line" type="submit" value="email">Send as email</button>
+        </div>
+        <p class="full form-note">This opens your own text or email app with the message filled in, ready to send.</p>
+      </form>
+
+      <div class="hours" data-reveal>
+        <div class="open-sign" data-open-sign><span class="mono">Right now</span><b>See hours below</b></div>
+        <table>
+          <caption class="sr">Opening hours, Central Time</caption>
+          <tbody>
+            <tr data-day="1"><th>Monday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="2"><th>Tuesday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="3"><th>Wednesday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="4"><th>Thursday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="5"><th>Friday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="6"><th>Saturday</th><td>8 AM – 10 PM</td></tr>
+            <tr data-day="0"><th>Sunday</th><td>11 AM – 3 PM</td></tr>
+          </tbody>
+        </table>
+        <address>
+          5151 Gus Thomasson Rd<br>Mesquite, TX 75150<br>
+          <a href="tel:+14692066834">(469) 206-6834</a><br>
+          <a href="mailto:Kingzauto5151@gmail.com">Kingzauto5151@gmail.com</a>
+        </address>
+      </div>
+    </div>
+  </div>
+  <div class="map" data-reveal="fade">
+    <iframe title="Map to Kingz Auto Care" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3352.4795931841313!2d-96.6574017!3d32.8325512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864ea77fef3ae5a1%3A0x3ee00e52c8a2bb79!2sKINGZ%20AUTO%20CARE!5e0!3m2!1sen!2s!4v1796659949120!5m2!1sen!2s" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
+
+<!-- 14. FINAL CTA -->
+<section class="cta" id="cta">
+  <div class="wrap">
+    <h2 data-split>Hear a noise? Bring it in.</h2>
+    <p data-reveal>Walk-ins welcome, 7 days a week.</p>
+    <div class="actions center" data-reveal>
+      <a class="btn btn-dark btn-xl" href="tel:+14692066834">Call now</a>
+      <a class="btn btn-light btn-xl" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Get directions <span class="arrow">→</span></a>
+    </div>
+  </div>
+  <div class="cta-road" aria-hidden="true"><div class="drive-car car-rig" data-cta></div><div class="drive-car car-rig" data-cta></div></div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span><span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span></a>
+      <p>Auto repair shop in Mesquite, Texas. All makes and models.</p>
+    </div>
+    <div><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#process">Our process</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a></div>
+    <div><h4>Popular services</h4><a href="#services">Engine &amp; transmission</a><a href="#services">Oil change</a><a href="#services">Tires &amp; alignment</a><a href="#services">Brakes</a><a href="#services">German &amp; performance</a></div>
+    <div><h4>Visit</h4><p>5151 Gus Thomasson Rd<br>Mesquite, TX 75150</p><a href="tel:+14692066834">(469) 206-6834</a><a href="https://www.facebook.com/kingzautocare" target="_blank" rel="noopener">Facebook</a><a href="https://www.groupon.com/deals/kingz-auto-care-1" target="_blank" rel="noopener">Groupon deals</a></div>
+  </div>
+  <div class="wrap foot-base mono"><span>© <span id="year">2026</span> Kingz Auto Care</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<div class="dock">
+  <a href="tel:+14692066834" class="dock-call">Call now</a>
+  <a href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
