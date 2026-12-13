@@ -476,3 +476,12 @@ h3 { font-size: 1.65rem; font-weight: 700; }
   .loader { display: none; }
   .w > span { transform: none; }
 }
+
+/* Social icons and legal links (footer, shared with the inner pages) */
+.social { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+.social a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.05); color: #fff; transition: transform .25s var(--ease), background-color .25s, color .25s; }
+.social a:hover { transform: translateY(-4px); background: var(--yellow); color: var(--ink); }
+.social svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.legal { display: inline-flex; gap: 1.2rem; }
+.legal a:hover { color: var(--yellow); }
+.foot-base { flex-wrap: wrap; }
