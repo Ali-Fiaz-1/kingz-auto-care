@@ -1,0 +1,59 @@
+{
+  "business": {
+    "name": "Kingz Auto Care",
+    "street": "5151 Gus Thomasson Rd",
+    "city": "Mesquite",
+    "region": "TX",
+    "zip": "75150",
+    "phone": "(469) 206-6834",
+    "tel": "+14692066834",
+    "email": "Kingzauto5151@gmail.com",
+    "map": "https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57",
+    "groupon": "https://www.groupon.com/deals/kingz-auto-care-1",
+    "facebook": "https://www.facebook.com/kingzautocare",
+    "rating": "4.8",
+    "reviews": 788,
+    "hours": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "open": "08:00", "close": "22:00", "label": "8 AM – 10 PM" },
+      { "days": ["Sunday"], "open": "11:00", "close": "15:00", "label": "11 AM – 3 PM" }
+    ]
+  },
+  "makes": [
+    { "name": "BMW", "group": "german" },
+    { "name": "Mercedes-Benz", "group": "german" },
+    { "name": "Audi", "group": "german" },
+    { "name": "Volkswagen", "group": "german" },
+    { "name": "Porsche", "group": "german" },
+    { "name": "MINI", "group": "german" },
+    { "name": "Ford", "group": "domestic" },
+    { "name": "Chevrolet", "group": "domestic" },
+    { "name": "GMC", "group": "domestic" },
+    { "name": "Ram", "group": "domestic" },
+    { "name": "Dodge", "group": "domestic" },
+    { "name": "Jeep", "group": "domestic" },
+    { "name": "Toyota", "group": "asian" },
+    { "name": "Honda", "group": "asian" },
+    { "name": "Nissan", "group": "asian" },
+    { "name": "Hyundai", "group": "asian" },
+    { "name": "Kia", "group": "asian" },
+    { "name": "Lexus", "group": "asian" },
+    { "name": "Subaru", "group": "asian" },
+    { "name": "Mazda", "group": "asian" },
+    { "name": "Other make", "group": "other" }
+  ],
+  "warningLights": {
+    "brake": { "name": "Brake system", "color": "red", "meaning": "This light can mean the parking brake is on, the brake fluid is low, or there is a problem in the brake system. If it stays on after the parking brake is released, or the pedal feels soft, have it checked before you drive far." },
+    "abs": { "name": "ABS", "color": "amber", "meaning": "The anti-lock braking system has detected a fault. Normal braking usually still works, but the anti-lock function may not. Get it checked soon." },
+    "engine": { "name": "Check engine", "color": "amber", "meaning": "The engine computer has stored a fault code. A steady light means get it looked at soon. A flashing light usually means a misfire that can damage the engine, so slow down and call us." },
+    "oil": { "name": "Oil pressure", "color": "red", "meaning": "Oil pressure is low. Stop driving as soon as it is safe, because running an engine without enough oil pressure can ruin it. Call us before you restart it." },
+    "temp": { "name": "Coolant temperature", "color": "red", "meaning": "The engine is running hot. Pull over safely and switch the engine off. Do not open the radiator cap while it is hot. Call us for next steps." },
+    "battery": { "name": "Battery / charging", "color": "red", "meaning": "The charging system is not keeping the battery topped up. The car may run for a short time on battery power only, so head straight for a safe place or the shop." },
+    "tpms": { "name": "Tire pressure", "color": "amber", "meaning": "One or more tires may be low on air, or a tire sensor needs attention. Check your tire pressures, and bring the car in if the light stays on." }
+  },
+  "makeNotes": {
+    "german": "German vehicles are part of what we do. Tell us the model and what it is doing and we will take it from there.",
+    "domestic": "Domestic cars, trucks and SUVs are all welcome. Mention the model and what it is doing when you call.",
+    "asian": "We work on all makes and models, including Asian imports. Tell us the model and what it is doing.",
+    "other": "We work on all makes and models. Tell us what you drive and what it is doing."
+  }
+}

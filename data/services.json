@@ -1,0 +1,772 @@
+{
+  "engine-and-transmission-repair": {
+    "name": "Engine & Transmission Repair and Rebuilds",
+    "short": "Engine & transmission",
+    "bookValue": "Engine repair or rebuild",
+    "tagline": "Repairs and full rebuilds when it needs more than a part",
+    "metaTitle": "Engine & Transmission Rebuilds | Mesquite, TX",
+    "metaDescription": "Engine and transmission repair and full rebuilds in Mesquite, TX. Walk-ins welcome at Kingz Auto Care. Call (469) 206-6834 for a quote.",
+    "heroHeadline": "Engine and transmission repair in Mesquite",
+    "heroSub": "Knocking, slipping, leaking or losing power? We diagnose it, explain it, and repair or rebuild it.",
+    "hero": { "alt": "Mechanic's hands working on an exposed car engine in a workshop" },
+    "intro": "When an engine or transmission starts to fail, the fix is not always another part. Sometimes the honest answer is a repair, and sometimes it is a full rebuild. We look at what the car is doing, explain your options in plain words, and start only after your go-ahead.",
+    "facts": [
+      { "k": "Work", "v": "Repairs and full rebuilds" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Engine diagnosis for knocks, ticks, misfires and power loss",
+      "Engine repair, including leaks, gaskets and overheating damage",
+      "Full engine rebuilds",
+      "Transmission diagnosis for slipping, delays and hard shifts",
+      "Transmission repair",
+      "Full transmission rebuilds",
+      "Fluid leak tracing and seal replacement",
+      "Check-engine light diagnosis"
+    ],
+    "signs": [
+      { "title": "Knocking or ticking", "text": "A knock that follows engine speed, or a tick that does not go away once warm, deserves a look before it turns into something bigger." },
+      { "title": "Slipping gears", "text": "The engine revs but the car does not accelerate the way it should, or it drops out of gear on its own." },
+      { "title": "Hard or delayed shifts", "text": "A clunk when you select Drive or Reverse, or a long pause before the car moves." },
+      { "title": "Smoke or burning smell", "text": "Blue, white or black smoke from the exhaust, or a burnt smell from under the car, points to something that needs checking." },
+      { "title": "Leaks under the car", "text": "Red, brown or dark fluid on the ground where you park can mean a transmission or engine seal has failed." },
+      { "title": "Flashing check-engine light", "text": "A flashing light usually means an active misfire. Slow down and call us instead of driving it hard." }
+    ],
+    "process": [
+      { "title": "Tell us the symptoms", "text": "Call or walk in. Give us the year, make and model and describe what the car is doing and when." },
+      { "title": "We diagnose it", "text": "We check fluids, read codes and test the car so we are fixing the cause, not guessing." },
+      { "title": "You choose the repair", "text": "We explain whether it needs a repair or a rebuild and what each involves. Work starts after your go-ahead." },
+      { "title": "Repair, rebuild, return", "text": "We do the work, check it, and talk you through what was done when you pick up the car." }
+    ],
+    "timeline": "Diagnosis can often start the same visit. Repairs and rebuilds depend on the vehicle and on parts, so call us for an estimate once we know what it needs.",
+    "vehicleNotes": {
+      "intro": "Engines and transmissions differ a lot between makes. Tell us what you drive.",
+      "german": "German engines and transmissions are part of our everyday work. Call with the model and year.",
+      "other": "Trucks, SUVs, cars and imports are all welcome. Call with the year, make and model."
+    },
+    "faqs": [
+      { "q": "Can you rebuild an engine or a transmission?", "a": "Yes, we do both repairs and rebuilds. Call with your year, make, model and the symptoms and we will tell you what to expect." },
+      { "q": "How do I know if it needs a repair or a full rebuild?", "a": "That depends on what we find. We diagnose first, then explain whether a repair will do or whether a rebuild makes more sense, before any work starts." },
+      { "q": "Do you work on German vehicles?", "a": "Yes. German vehicles and performance work are part of what we do, alongside all other makes and models." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome. You can also call ahead or use the booking page to tell us what is coming." },
+      { "q": "How much does a rebuild cost?", "a": "It depends on the vehicle and what is wrong, so we do not quote a price without seeing it. Call (469) 206-6834 for a quote." },
+      { "q": "Can I still drive it if the check-engine light is on?", "a": "A steady light usually means get it checked soon. A flashing light, low oil pressure or an overheating gauge means stop driving and call us." }
+    ],
+    "gallery": [
+      { "alt": "Car engine bay with the hood open", "caption": "Engine bay (illustrative photo)" },
+      { "alt": "Close-up of a car engine block and components", "caption": "Engine components (illustrative photo)" },
+      { "alt": "Automatic transmission removed from a vehicle", "caption": "Transmission (illustrative photo)" },
+      { "alt": "Mechanic with tools working under a raised car", "caption": "Under the car (illustrative photo)" }
+    ],
+    "related": ["complete-auto-repair", "coolant-flush", "german-vehicle-service"],
+    "cta": { "headline": "Engine or transmission trouble? Bring it in.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": ["engine", "oil", "temp"],
+    "symptoms": [
+      { "label": "Slipping gears or hard shifts" },
+      { "label": "Knocking, ticking or loss of power" },
+      { "label": "Smoke from the exhaust or an oil leak" }
+    ]
+  },
+
+  "complete-auto-repair": {
+    "name": "Complete Auto Repair",
+    "short": "Complete auto repair",
+    "bookValue": "General auto repair",
+    "tagline": "From warning lights to worn parts, all under one roof",
+    "metaTitle": "Complete Auto Repair in Mesquite, TX | Kingz",
+    "metaDescription": "General auto repair for all makes and models in Mesquite, TX. Diagnostics, batteries, belts and more. Walk-ins welcome. Call (469) 206-6834.",
+    "heroHeadline": "Complete auto repair in Mesquite",
+    "heroSub": "One shop for the warning light, the weird noise and the worn part. All makes and models.",
+    "hero": { "alt": "Open car hood in a bright auto repair garage" },
+    "intro": "Not every problem fits a neat label. If something is off with your car, bring it to one shop that can look at all of it. We diagnose the problem, explain what we find, and fix what needs fixing.",
+    "facts": [
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Open", "v": "7 days a week" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Warning-light and check-engine diagnosis",
+      "Battery testing and replacement",
+      "Belts and hoses",
+      "Starting and charging system faults",
+      "Electrical problems",
+      "Fluid checks and leaks",
+      "Cooling, brake and tire work in the same shop",
+      "Advice on what can wait and what cannot"
+    ],
+    "signs": [
+      { "title": "A warning light is on", "text": "Check-engine, battery, ABS or any other light that stays lit is the car telling you something." },
+      { "title": "Slow or no start", "text": "Slow cranking, clicking or a dead battery can come from the battery, starter or charging system." },
+      { "title": "Strange noises", "text": "Squeals, whines, grinding or rattles that are new, or that are getting louder." },
+      { "title": "Fluid under the car", "text": "Spots on the ground where you park are worth checking early." },
+      { "title": "Rough running", "text": "Shaking at idle, stumbling or poor fuel economy." },
+      { "title": "Something just feels wrong", "text": "You know your car. If it feels different, it is fine to ask us to take a look." }
+    ],
+    "process": [
+      { "title": "Describe it", "text": "Tell us what the car is doing and when it started. The more detail, the quicker we narrow it down." },
+      { "title": "Inspect and test", "text": "We look the car over and test the likely causes instead of swapping parts and hoping." },
+      { "title": "Explained in plain words", "text": "We tell you what we found, what it needs now and what can wait. Work starts after your go-ahead." },
+      { "title": "Fixed and checked", "text": "We complete the repair and check the car before you drive away." }
+    ],
+    "timeline": "Simple jobs may be handled while you wait. Others depend on diagnosis and parts. Call us and we will tell you what to expect.",
+    "vehicleNotes": {
+      "intro": "We work on domestic, Asian and European vehicles.",
+      "german": "German cars and SUVs are welcome, and so is performance work.",
+      "other": "Trucks, SUVs, sedans and imports are all fine. Tell us what you drive."
+    },
+    "faqs": [
+      { "q": "What kinds of problems can you look at?", "a": "Warning lights, noises, starting trouble, leaks, rough running and more. If you are not sure which service you need, describe the problem and we will point you the right way." },
+      { "q": "Do you work on all makes and models?", "a": "Yes. We work on domestic, Asian and European vehicles, with a particular interest in German and performance cars." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome. Booking a visit just lets us plan for you." },
+      { "q": "Will you explain the repair before starting?", "a": "Yes. We tell you what the car needs in plain words and start after your go-ahead." },
+      { "q": "How do I pay?", "a": "Credit cards, debit cards and tap-to-pay on your phone." }
+    ],
+    "gallery": [
+      { "alt": "Mechanic inspecting under the hood of a car", "caption": "Under the hood (illustrative photo)" },
+      { "alt": "Technician reading a diagnostic scanner connected to a car", "caption": "Diagnostics (illustrative photo)" },
+      { "alt": "Car battery with terminals being tested", "caption": "Battery and electrical (illustrative photo)" },
+      { "alt": "Set of wrenches and tools on a workshop bench", "caption": "Workshop tools (illustrative photo)" }
+    ],
+    "related": ["engine-and-transmission-repair", "brake-service", "suspension-and-steering"],
+    "cta": { "headline": "Not sure what it needs? Bring it in.", "text": "Walk-ins welcome, 7 days a week." },
+    "warningLights": ["engine", "battery"],
+    "symptoms": [
+      { "label": "Check-engine or another warning light is on" },
+      { "label": "Slow to start, or it will not start" },
+      { "label": "A strange noise I cannot place" }
+    ]
+  },
+
+  "german-vehicle-service": {
+    "name": "German Vehicle Service",
+    "short": "German vehicles",
+    "bookValue": "German vehicle service",
+    "tagline": "BMW, Mercedes-Benz, Audi and more, handled by a shop that works on them",
+    "metaTitle": "German Car Service in Mesquite, TX | Kingz",
+    "metaDescription": "Service and repair for BMW, Mercedes-Benz, Audi, Volkswagen and Porsche in Mesquite, TX. Walk-ins welcome. Call (469) 206-6834.",
+    "heroHeadline": "German car service in Mesquite",
+    "heroSub": "BMW, Mercedes-Benz, Audi, Volkswagen, Porsche and more, looked after by a shop that works on them.",
+    "hero": { "alt": "Dark German sedan parked on a city street at dusk" },
+    "intro": "German engineering rewards good care and punishes guesswork. German vehicles are a core part of what we do, from scheduled maintenance to chasing down a fault. Tell us the model and what it is doing and we will take it from there.",
+    "facts": [
+      { "k": "Makes", "v": "BMW, Mercedes-Benz, Audi, VW, Porsche" },
+      { "k": "Also", "v": "All other makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Scheduled maintenance for German vehicles",
+      "Fault diagnosis for warning lights and drivability issues",
+      "Oil changes using the right oil for your engine",
+      "Brake service",
+      "Suspension and steering work",
+      "Cooling system service",
+      "Engine and transmission repair",
+      "Wheel alignment and tires"
+    ],
+    "signs": [
+      { "title": "A service or warning light", "text": "German cars report a lot. A light on the dash is worth reading properly instead of clearing and hoping." },
+      { "title": "Overdue maintenance", "text": "Oil, brake fluid, coolant and filters all age. If you are not sure when each was done, we can help you work it out." },
+      { "title": "Clunks and vibrations", "text": "Worn suspension and steering parts show up as noises over bumps or a loose feel at speed." },
+      { "title": "Overheating or coolant loss", "text": "Cooling components are a known area to keep an eye on in many vehicles. Do not ignore a rising temperature gauge." },
+      { "title": "Oil leaks", "text": "Spots under the car or a burning-oil smell after a drive." },
+      { "title": "Rough or hesitant running", "text": "Stumbling, a rough idle or a loss of power should be diagnosed, not ignored." }
+    ],
+    "process": [
+      { "title": "Tell us the car", "text": "Year, model, mileage and what it is doing. German models vary a lot, so detail helps." },
+      { "title": "Diagnose properly", "text": "We read the codes and then test, so the repair matches the cause." },
+      { "title": "Options explained", "text": "We tell you what the car needs now and what can wait. Work starts after your go-ahead." },
+      { "title": "Repair and road check", "text": "We do the work, check it, and walk you through what was done." }
+    ],
+    "timeline": "Maintenance can be quick. Diagnosis and repairs depend on the car and on parts availability, so call for an estimate.",
+    "vehicleNotes": {
+      "intro": "Pick your make below and we will point you to the right next step.",
+      "german": "This is the page for you. German vehicles are part of what we do.",
+      "other": "We also work on every other make and model, so you are welcome too."
+    },
+    "faqs": [
+      { "q": "Which German brands do you work on?", "a": "German vehicles are part of what we do, including BMW, Mercedes-Benz, Audi, Volkswagen and Porsche. Call with your model to confirm." },
+      { "q": "Do I have to go to a dealer for German car repairs?", "a": "Many owners choose an independent shop. We work on German vehicles alongside every other make and model." },
+      { "q": "Can you do scheduled maintenance?", "a": "Yes. Tell us the model and mileage and we can go through what is due." },
+      { "q": "Can you diagnose a warning light on my BMW, Mercedes or Audi?", "a": "Yes. We read the codes and test the car so we can tell you what is wrong and what it needs." },
+      { "q": "Do you do performance work on German cars?", "a": "Yes. See our performance work and parts page, or call and talk through your build." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome, and you can book a visit online if you prefer." }
+    ],
+    "gallery": [
+      { "alt": "Black German luxury sedan parked outdoors", "caption": "German sedan (illustrative photo)" },
+      { "alt": "Close-up of a German car's front grille and headlights", "caption": "Front end (illustrative photo)" },
+      { "alt": "Dashboard of a modern luxury car with instrument cluster", "caption": "Instrument cluster (illustrative photo)" },
+      { "alt": "Wheel and brake of a luxury sports car", "caption": "Wheel and brake (illustrative photo)" }
+    ],
+    "related": ["performance-parts-and-tuning", "brake-service", "quick-oil-change"],
+    "cta": { "headline": "Drive a German car? We work on it.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": [],
+    "symptoms": [
+      { "label": "Service or warning light on my BMW, Mercedes or Audi" },
+      { "label": "Scheduled maintenance is due on my German car" }
+    ]
+  },
+
+  "performance-parts-and-tuning": {
+    "name": "Performance Work & Parts",
+    "short": "Performance work",
+    "bookValue": "Performance work",
+    "tagline": "Upgrades and builds for drivers who want more from their car",
+    "metaTitle": "Performance Parts & Tuning | Mesquite, TX",
+    "metaDescription": "Performance work and parts fitting in Mesquite, TX. Exhaust, intake, brake and suspension upgrades. Call Kingz Auto Care at (469) 206-6834.",
+    "heroHeadline": "Performance work and parts in Mesquite",
+    "heroSub": "Exhaust, intake, brakes, suspension and builds. Talk through what you want and we will tell you what is possible.",
+    "hero": { "alt": "Sports car engine bay with performance intake and exhaust components" },
+    "intro": "A performance build works best when the parts work together. We fit performance parts and do tuning-minded repairs, and we like to hear the plan first. Tell us what you drive and what you want from it.",
+    "facts": [
+      { "k": "Work", "v": "Parts fitting and upgrades" },
+      { "k": "Vehicles", "v": "German, domestic and more" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Start", "v": "Talk to us about your build" }
+    ],
+    "whatWeDo": [
+      "Performance parts fitting",
+      "Exhaust and intake work",
+      "Brake upgrades",
+      "Suspension upgrades",
+      "Wheel and tire setups",
+      "Wheel alignment for the new setup",
+      "Tuning-minded repairs and maintenance",
+      "Advice on what to do first and what can wait"
+    ],
+    "signs": [
+      { "title": "You want more power", "text": "Intakes, exhausts and other bolt-ons are a common first step. We can talk through what fits your car." },
+      { "title": "The brakes cannot keep up", "text": "More power and grip means more demand on the brakes. Upgrades or fresh fluid can help." },
+      { "title": "Handling feels soft", "text": "Worn or soft suspension takes the edge off a fast car. Upgrades and an alignment can sharpen it." },
+      { "title": "You bought a modified car", "text": "A used performance car deserves a proper inspection so you know what you have." },
+      { "title": "New parts need fitting", "text": "You have the parts and want them fitted properly." },
+      { "title": "Something changed after a mod", "text": "A new noise, light or drivability change after modifications is worth getting checked." }
+    ],
+    "process": [
+      { "title": "Talk through the build", "text": "Tell us the car, the parts and the goal. We will tell you what makes sense." },
+      { "title": "Plan the work", "text": "We agree what to do and in what order, and we tell you what to expect." },
+      { "title": "Fit and set up", "text": "We fit the parts and set the car up so they work together." },
+      { "title": "Check and hand over", "text": "We check the work and explain what changed." }
+    ],
+    "timeline": "It depends on the parts and the scope of the work. Call with your plan and we will give you an idea of what to expect.",
+    "vehicleNotes": {
+      "intro": "Builds come in every shape. Pick your make below.",
+      "german": "German performance cars are a favorite. Call with the model and the plan.",
+      "other": "Trucks, muscle cars and imports are welcome too."
+    },
+    "faqs": [
+      { "q": "What performance work do you do?", "a": "We fit performance parts and do exhaust, intake, brake and suspension work. Call and describe your build." },
+      { "q": "Do you supply the parts?", "a": "Call us with your plan. We can talk through what you have and what you need." },
+      { "q": "Can you work on a car that is already modified?", "a": "Yes. Tell us what has been done to it and what it is doing." },
+      { "q": "Will upgrades affect my daily driving?", "a": "It depends on the parts. We will talk through the trade-offs before you commit." },
+      { "q": "Do you work on German performance cars?", "a": "Yes. German vehicles and performance work are both part of what we do." }
+    ],
+    "gallery": [
+      { "alt": "Performance car with its hood open showing a modified engine bay", "caption": "Modified engine bay (illustrative photo)" },
+      { "alt": "Stainless steel performance exhaust tips on a sports car", "caption": "Exhaust (illustrative photo)" },
+      { "alt": "Large drilled performance brake rotor and caliper", "caption": "Big brakes (illustrative photo)" },
+      { "alt": "Sports car cornering on a road", "caption": "On the road (illustrative photo)" }
+    ],
+    "related": ["german-vehicle-service", "brake-service", "suspension-and-steering"],
+    "cta": { "headline": "Planning a build? Let us hear it.", "text": "Call or walk in and talk it through." },
+    "warningLights": [],
+    "symptoms": [
+      { "label": "I want more power or a better exhaust" },
+      { "label": "I want to upgrade my brakes or suspension" }
+    ]
+  },
+
+  "quick-oil-change": {
+    "name": "Quick Oil Change",
+    "short": "Quick oil change",
+    "bookValue": "Oil change",
+    "tagline": "In and out fast, with the right oil and filter for your engine",
+    "metaTitle": "Quick Oil Change in Mesquite, TX | Kingz",
+    "metaDescription": "Quick oil changes in Mesquite, TX. Walk-ins welcome, 7 days a week. Check Groupon for deals or call (469) 206-6834 for today's price.",
+    "heroHeadline": "Quick oil change in Mesquite",
+    "heroSub": "Walk in, no appointment needed. The right oil and filter for your engine.",
+    "hero": { "alt": "Fresh engine oil being poured into a car engine" },
+    "intro": "Fresh oil is the cheapest way to look after an engine. Drive in and we will change the oil and filter and tell you if anything else needs attention. The price depends on your vehicle and oil type, so call for today's price.",
+    "facts": [
+      { "k": "Appointment", "v": "Not needed" },
+      { "k": "Open", "v": "7 days a week" },
+      { "k": "Price", "v": "Call for a quote" },
+      { "k": "Deals", "v": "See our Groupon page" }
+    ],
+    "whatWeDo": [
+      "Oil and filter change",
+      "The right oil grade for your engine",
+      "Oil level and leak check",
+      "Fluid top-up on request",
+      "Look-over for other items that need attention",
+      "Walk-ins welcome, no appointment needed",
+      "Oil changes for German and performance cars",
+      "Oil changes for trucks and SUVs"
+    ],
+    "signs": [
+      { "title": "The oil light came on", "text": "Check the level and call us. If it is the red oil pressure light, stop driving as soon as it is safe." },
+      { "title": "You have lost track", "text": "If you do not remember your last change, it is probably time." },
+      { "title": "The oil looks dark or gritty", "text": "Old oil darkens and loses its ability to protect." },
+      { "title": "The engine sounds louder", "text": "Old or low oil can make the engine sound rougher." },
+      { "title": "Mileage is up", "text": "Check your owner's manual for the interval for your car." },
+      { "title": "Hard use", "text": "Towing, short trips and heavy traffic are all hard on oil." }
+    ],
+    "process": [
+      { "title": "Drive in", "text": "No appointment needed. Tell us what you drive." },
+      { "title": "We pick the oil", "text": "We choose the right oil grade and filter for your engine." },
+      { "title": "Drain, replace, refill", "text": "We change the oil and filter and refill to the correct level." },
+      { "title": "Check and go", "text": "We check the level, look for leaks and tell you if anything else needs attention." }
+    ],
+    "timeline": "Quick turnaround, which is the point. Call to check how busy the shop is.",
+    "vehicleNotes": {
+      "intro": "The right oil depends on the engine. Pick your make below.",
+      "german": "German engines are particular about oil. We will use the right grade for yours.",
+      "other": "Cars, trucks and SUVs are all welcome."
+    },
+    "faqs": [
+      { "q": "How much is an oil change?", "a": "It depends on your vehicle and oil type. Call for today's price, and check our Groupon page for current deals." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Where are the Groupon deals?", "a": "You can find our current Groupon deals at groupon.com/deals/kingz-auto-care-1." },
+      { "q": "Do you change oil on German cars?", "a": "Yes. Tell us the model and we will use the right oil for it." },
+      { "q": "How often should I change my oil?", "a": "It depends on the car and how you drive. Your owner's manual gives the interval, and we can help you work it out." }
+    ],
+    "gallery": [
+      { "alt": "Golden motor oil pouring from a bottle", "caption": "Fresh oil (illustrative photo)" },
+      { "alt": "Mechanic checking the dipstick on a car engine", "caption": "Checking the level (illustrative photo)" },
+      { "alt": "New oil filters lined up on a shelf", "caption": "Oil filters (illustrative photo)" },
+      { "alt": "Car raised on a lift in a service bay", "caption": "On the lift (illustrative photo)" }
+    ],
+    "related": ["complete-auto-repair", "coolant-flush", "tires"],
+    "cta": { "headline": "Oil change due? Just drive in.", "text": "Walk-ins welcome. Check Groupon for deals." },
+    "warningLights": ["oil"],
+    "grouponCta": true,
+    "symptoms": [
+      { "label": "Oil change is due, or the oil light is on" },
+      { "label": "I do not remember my last oil change" }
+    ]
+  },
+
+  "wheel-alignment": {
+    "name": "Wheel Alignment",
+    "short": "Wheel alignment",
+    "bookValue": "Wheel alignment",
+    "tagline": "Stop the pull and the uneven tire wear",
+    "metaTitle": "Wheel Alignment in Mesquite, TX | Kingz",
+    "metaDescription": "Wheel alignment in Mesquite, TX. Fix a car that pulls or an off-center steering wheel. Walk-ins welcome. Call (469) 206-6834 for a quote.",
+    "heroHeadline": "Wheel alignment in Mesquite",
+    "heroSub": "Car pulling to one side? Steering wheel crooked? An alignment can put it right and protect your tires.",
+    "hero": { "alt": "Car wheel with alignment equipment attached in a service bay" },
+    "intro": "Potholes, curbs and wear push your wheels out of line, and the first sign is often a pull or a tire wearing unevenly. An alignment sets the wheels back to the right angles. Reviewers on Google mention alignments as a reason they recommend the shop.",
+    "facts": [
+      { "k": "Fixes", "v": "Pulling and uneven tire wear" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Wheel alignment",
+      "Steering wheel centering",
+      "Checking tires for uneven wear",
+      "Checking steering and suspension parts that affect alignment",
+      "Alignment after new tires",
+      "Alignment after suspension work",
+      "Alignment for German and performance cars",
+      "Explanation of what we found"
+    ],
+    "signs": [
+      { "title": "Pulling to one side", "text": "On a straight, flat road the car drifts left or right when you let go of the wheel." },
+      { "title": "Off-center steering wheel", "text": "The wheel is crooked while the car is driving straight." },
+      { "title": "Uneven tire wear", "text": "The inside or outside edge of a tire is wearing faster than the rest." },
+      { "title": "Hit a pothole or curb", "text": "A hard knock can move the alignment even if nothing looks wrong." },
+      { "title": "Steering feels loose", "text": "Wandering or a vague feel at speed." },
+      { "title": "New tires", "text": "An alignment helps protect your new tires from day one." }
+    ],
+    "process": [
+      { "title": "Check the tires", "text": "We look at how the tires are wearing, which tells us a lot." },
+      { "title": "Measure", "text": "We measure the wheel angles against the specification for your car." },
+      { "title": "Adjust", "text": "We adjust what can be adjusted. If a worn part is in the way, we tell you." },
+      { "title": "Confirm", "text": "We check the result and explain what we changed." }
+    ],
+    "timeline": "Alignments are typically a short visit. Call to check how busy the shop is.",
+    "vehicleNotes": {
+      "intro": "Different makes have different alignment needs.",
+      "german": "German cars are sensitive to alignment. We will set it to specification.",
+      "other": "Cars, trucks and SUVs are all welcome."
+    },
+    "faqs": [
+      { "q": "How do I know if I need an alignment?", "a": "Pulling, an off-center steering wheel and uneven tire wear are the usual signs." },
+      { "q": "How much is an alignment?", "a": "It depends on the vehicle, so call (469) 206-6834 for a quote." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Should I get an alignment with new tires?", "a": "It is a good idea. It helps the new tires wear evenly." },
+      { "q": "What if my car still pulls after an alignment?", "a": "A worn steering or suspension part, or a tire problem, can cause pulling. We will check and tell you what we find." },
+      { "q": "Do you do alignments on German cars?", "a": "Yes. We work on all makes and models, including German vehicles." }
+    ],
+    "gallery": [
+      { "alt": "Wheel alignment sensor clamped on a car wheel", "caption": "Alignment sensor (illustrative photo)" },
+      { "alt": "Technician adjusting the suspension of a raised car", "caption": "Adjusting (illustrative photo)" },
+      { "alt": "Worn tire showing uneven tread wear", "caption": "Uneven wear (illustrative photo)" },
+      { "alt": "Driver's hands on a steering wheel on a straight road", "caption": "Straight steering (illustrative photo)" }
+    ],
+    "related": ["tires", "suspension-and-steering", "brake-service"],
+    "cta": { "headline": "Car pulling? Get it straightened out.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": [],
+    "symptoms": [
+      { "label": "Pulling to one side" },
+      { "label": "Steering wheel is off-center" },
+      { "label": "Tires are wearing unevenly" }
+    ]
+  },
+
+  "tires": {
+    "name": "New & Used Tires and Tire Repair",
+    "short": "New & used tires, repair",
+    "bookValue": "Tires or tire repair",
+    "tagline": "New tires, quality used tires and flat repair",
+    "metaTitle": "New & Used Tires, Tire Repair | Mesquite, TX",
+    "metaDescription": "New and used tires, mounting, balancing and flat repair in Mesquite, TX. Walk-ins welcome. Call (469) 206-6834 with your tire size.",
+    "heroHeadline": "New and used tires in Mesquite",
+    "heroSub": "New tires, quality used tires, mounting, balancing and flat repair. Call with your tire size.",
+    "hero": { "alt": "Row of car tires stacked in a tire shop" },
+    "intro": "Tires are the only part of your car that touches the road. We offer new and used tires, mounting and balancing, and flat repair. Call with your tire size and we will tell you what is available.",
+    "facts": [
+      { "k": "Tires", "v": "New and used" },
+      { "k": "Also", "v": "Flat repair and balancing" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "New tires",
+      "Quality used tires",
+      "Tire mounting",
+      "Wheel balancing",
+      "Flat tire repair",
+      "Tire rotation on request",
+      "Wheel alignment to protect new tires",
+      "Advice on whether a tire can be repaired or needs replacing"
+    ],
+    "signs": [
+      { "title": "A flat or slow leak", "text": "Pressure that keeps dropping may be a nail, a bad valve or a bead leak." },
+      { "title": "Worn tread", "text": "Tread that is smooth or close to the wear bars means less grip, especially in the wet." },
+      { "title": "Vibration at speed", "text": "A shake in the steering wheel or seat can mean a wheel needs balancing." },
+      { "title": "Bulges or cracks", "text": "Damage on the sidewall is a reason to have the tire looked at straight away." },
+      { "title": "Uneven wear", "text": "Edges wearing faster than the middle can point to alignment or pressure problems." },
+      { "title": "Tire pressure light", "text": "The light can mean low pressure or a sensor problem." }
+    ],
+    "process": [
+      { "title": "Tell us the size", "text": "The size is printed on the tire sidewall. Call with it or bring the car in." },
+      { "title": "Choose new or used", "text": "We tell you what is available and what suits how you drive." },
+      { "title": "Mount and balance", "text": "We fit the tires and balance the wheels." },
+      { "title": "Check and go", "text": "We check pressures and talk through anything else we noticed." }
+    ],
+    "timeline": "Flat repairs and tire changes are usually a short visit. Availability of a specific size varies, so call ahead.",
+    "vehicleNotes": {
+      "intro": "Tire sizes vary a lot. Pick your make below.",
+      "german": "German cars often use larger or performance tire sizes. Call with the size.",
+      "other": "Cars, trucks and SUVs are all welcome."
+    },
+    "faqs": [
+      { "q": "Do you sell used tires?", "a": "We offer new and used tires, plus tire repair. Call with your tire size to check what is available." },
+      { "q": "Can you fix a flat?", "a": "Often, yes. We will look at the tire and tell you if it can be repaired or needs replacing." },
+      { "q": "How much do tires cost?", "a": "It depends on the size and whether you choose new or used, so call (469) 206-6834 for a quote." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Should I get an alignment with new tires?", "a": "It is a good idea. It helps the tires wear evenly." },
+      { "q": "Where do I find my tire size?", "a": "It is printed on the sidewall of your tire, for example a series of numbers and letters." }
+    ],
+    "gallery": [
+      { "alt": "Stack of new black car tires", "caption": "New tires (illustrative photo)" },
+      { "alt": "Tire mounted on a tire-changing machine", "caption": "Mounting (illustrative photo)" },
+      { "alt": "Close-up of tire tread pattern", "caption": "Tread (illustrative photo)" },
+      { "alt": "Wheel on a balancing machine in a shop", "caption": "Balancing (illustrative photo)" }
+    ],
+    "related": ["wheel-alignment", "suspension-and-steering", "brake-service"],
+    "cta": { "headline": "Need tires? Call with your size.", "text": "Walk-ins welcome, 7 days a week." },
+    "warningLights": ["tpms"],
+    "symptoms": [
+      { "label": "A flat tire or a slow leak" },
+      { "label": "Vibration at highway speed" },
+      { "label": "My tread is worn" }
+    ]
+  },
+
+  "brake-service": {
+    "name": "Brakes & Brake Fluid Flush",
+    "short": "Brakes & fluid flush",
+    "bookValue": "Brakes or brake fluid flush",
+    "tagline": "Pads, rotors and brake fluid so the car stops the way it should",
+    "metaTitle": "Brake Service & Fluid Flush | Mesquite, TX",
+    "metaDescription": "Brake repair, pads, rotors and brake fluid flush in Mesquite, TX. Walk-ins welcome at Kingz Auto Care. Call (469) 206-6834.",
+    "heroHeadline": "Brake service in Mesquite",
+    "heroSub": "Squealing, grinding or a soft pedal? Get your brakes checked and your brake fluid refreshed.",
+    "hero": { "alt": "Car brake disc and caliper close-up" },
+    "intro": "Brakes are not a part to put off. We check the pads, rotors, calipers and fluid, tell you what we find, and fix what needs fixing. Customers on Google say the team took time to explain what their brakes needed.",
+    "facts": [
+      { "k": "Work", "v": "Pads, rotors, calipers, fluid" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Brake inspection",
+      "Brake pad replacement",
+      "Rotor replacement",
+      "Caliper repair and replacement",
+      "Brake fluid flush",
+      "Brake line and hose checks",
+      "Brake upgrades for performance cars",
+      "Explanation of what we found"
+    ],
+    "signs": [
+      { "title": "Squealing", "text": "A high squeal when braking is often the pads telling you they are worn." },
+      { "title": "Grinding", "text": "A grinding sound can mean the pads are gone and metal is on metal. Do not wait." },
+      { "title": "Vibration when braking", "text": "A pulsing pedal or shaking steering wheel can point to warped rotors." },
+      { "title": "Soft or sinking pedal", "text": "A pedal that feels spongy or sinks needs attention straight away." },
+      { "title": "Pulling when braking", "text": "The car drifts to one side as you brake." },
+      { "title": "Brake warning light", "text": "A red brake light that stays on is a reason to get the car checked before driving far." }
+    ],
+    "process": [
+      { "title": "Tell us what you notice", "text": "Describe the noise, the feel and when it happens." },
+      { "title": "Inspect the system", "text": "We check pads, rotors, calipers, lines and fluid." },
+      { "title": "Explained in plain words", "text": "We show you what we found and what it needs. Work starts after your go-ahead." },
+      { "title": "Repair and test", "text": "We do the work and test the brakes before you leave." }
+    ],
+    "timeline": "Inspections are quick. Repairs depend on what is needed and on parts, so call for an estimate.",
+    "vehicleNotes": {
+      "intro": "Brake parts differ a lot between makes.",
+      "german": "German cars often have larger brakes and wear indicators. Tell us the model.",
+      "other": "Trucks, SUVs, cars and imports are all welcome."
+    },
+    "faqs": [
+      { "q": "How do I know if I need new brakes?", "a": "Squealing, grinding, vibration and a soft pedal are the usual signs. If in doubt, ask us to take a look." },
+      { "q": "What is a brake fluid flush?", "a": "Brake fluid absorbs moisture over time. A flush replaces the old fluid with fresh fluid." },
+      { "q": "How much do brakes cost?", "a": "It depends on the vehicle and what it needs, so call (469) 206-6834 for a quote." },
+      { "q": "Is it safe to drive with a grinding noise?", "a": "We would not wait. Grinding usually means worn-out pads. Call us." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Do you work on German cars?", "a": "Yes. We work on all makes and models, including German vehicles." }
+    ],
+    "gallery": [
+      { "alt": "Brake rotor and red caliper on a car wheel hub", "caption": "Rotor and caliper (illustrative photo)" },
+      { "alt": "Set of new brake pads on a workbench", "caption": "Brake pads (illustrative photo)" },
+      { "alt": "Brake fluid reservoir under a car hood", "caption": "Brake fluid (illustrative photo)" },
+      { "alt": "Mechanic inspecting a brake disc with the wheel removed", "caption": "Inspection (illustrative photo)" }
+    ],
+    "related": ["suspension-and-steering", "tires", "wheel-alignment"],
+    "cta": { "headline": "Brakes squealing? Do not wait.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": ["brake", "abs"],
+    "symptoms": [
+      { "label": "Squealing or grinding when I brake" },
+      { "label": "The brake pedal feels soft" },
+      { "label": "The brake or ABS light is on" }
+    ]
+  },
+
+  "coolant-flush": {
+    "name": "Coolant Flush",
+    "short": "Coolant flush",
+    "bookValue": "Coolant flush",
+    "tagline": "Help your engine hold its temperature through a Texas summer",
+    "metaTitle": "Coolant Flush & Cooling Service | Mesquite, TX",
+    "metaDescription": "Coolant flush and cooling system service in Mesquite, TX. Prevent overheating. Walk-ins welcome. Call Kingz Auto Care (469) 206-6834.",
+    "heroHeadline": "Coolant flush in Mesquite",
+    "heroSub": "Fresh coolant helps keep your engine from overheating. Heat, traffic and long drives are when it counts.",
+    "hero": { "alt": "Open coolant reservoir and radiator in a car engine bay" },
+    "intro": "Coolant does not last forever. Old coolant protects less, and a cooling system that is neglected is a common reason cars end up on the side of the road. A coolant flush replaces the old coolant with fresh, and we check the hoses and radiator while we are there.",
+    "facts": [
+      { "k": "Work", "v": "Flush, fill and cooling checks" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Coolant flush",
+      "Fresh coolant to the right specification for your car",
+      "Hose and clamp check",
+      "Radiator and cap check",
+      "Leak tracing",
+      "Thermostat and water pump checks when needed",
+      "Heater problems linked to the cooling system",
+      "Overheating diagnosis"
+    ],
+    "signs": [
+      { "title": "Temperature gauge rising", "text": "If the gauge climbs in traffic or on hot days, have the cooling system checked." },
+      { "title": "Sweet smell", "text": "A sweet smell from the engine bay or the vents can mean coolant is leaking." },
+      { "title": "Coolant puddles", "text": "Green, pink or orange fluid under the car." },
+      { "title": "Heater blowing cold", "text": "Low coolant or a cooling problem can leave the cabin heater cold." },
+      { "title": "Low coolant level", "text": "Topping up again and again means coolant is going somewhere." },
+      { "title": "Overdue maintenance", "text": "If you cannot remember the last flush, ask us what your car needs." }
+    ],
+    "process": [
+      { "title": "Check the system", "text": "We look at the coolant, hoses, radiator and cap." },
+      { "title": "Drain and flush", "text": "We drain the old coolant and flush the system." },
+      { "title": "Refill and bleed", "text": "We fill with the right coolant and remove trapped air." },
+      { "title": "Test and explain", "text": "We check for leaks and tell you about anything that needs attention." }
+    ],
+    "timeline": "A flush is usually a short visit. Repairs depend on what we find, so call for an estimate.",
+    "vehicleNotes": {
+      "intro": "Coolant types differ between makes.",
+      "german": "German cars often need a specific coolant type. We will use the right one.",
+      "other": "Cars, trucks and SUVs are all welcome."
+    },
+    "faqs": [
+      { "q": "What does a coolant flush do?", "a": "It replaces old coolant with fresh coolant so the engine can hold its temperature properly." },
+      { "q": "How often do I need one?", "a": "It depends on the car. Your owner's manual gives the interval, and we can help." },
+      { "q": "My car is overheating. What should I do?", "a": "Pull over safely, switch the engine off and let it cool. Do not open the radiator cap while it is hot. Then call us." },
+      { "q": "How much is a coolant flush?", "a": "It depends on the vehicle, so call (469) 206-6834 for a quote." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." }
+    ],
+    "gallery": [
+      { "alt": "Car radiator with hoses in an engine bay", "caption": "Radiator and hoses (illustrative photo)" },
+      { "alt": "Bottle of coolant being poured into a reservoir", "caption": "Fresh coolant (illustrative photo)" },
+      { "alt": "Car temperature gauge showing the engine getting hot", "caption": "Temperature gauge (illustrative photo)" },
+      { "alt": "Mechanic checking a hose under the hood", "caption": "Hose check (illustrative photo)" }
+    ],
+    "related": ["engine-and-transmission-repair", "quick-oil-change", "complete-auto-repair"],
+    "cta": { "headline": "Beat the heat. Get your coolant checked.", "text": "Walk-ins welcome, 7 days a week." },
+    "warningLights": ["temp"],
+    "symptoms": [
+      { "label": "The engine is overheating" },
+      { "label": "A sweet smell or coolant leak" },
+      { "label": "The heater is blowing cold air" }
+    ]
+  },
+
+  "suspension-and-steering": {
+    "name": "Suspension & Steering",
+    "short": "Suspension & steering",
+    "bookValue": "Suspension or steering",
+    "tagline": "Fix the clunks, the bounce and the loose steering",
+    "metaTitle": "Suspension & Steering Repair | Mesquite, TX",
+    "metaDescription": "Suspension and steering repair in Mesquite, TX. Clunks, bouncy ride and loose steering fixed. Walk-ins welcome. Call (469) 206-6834.",
+    "heroHeadline": "Suspension and steering in Mesquite",
+    "heroSub": "Clunks over bumps, a bouncy ride or loose steering all point to worn parts underneath.",
+    "hero": { "alt": "Car suspension coil spring and shock absorber underneath a vehicle" },
+    "intro": "Your suspension and steering hold the car on the road. When tie rods, shocks, struts or arms wear out, the car tells you with noises and a vague feel. We find what has worn, explain it and fix it.",
+    "facts": [
+      { "k": "Work", "v": "Front-end and suspension parts" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Suspension inspection",
+      "Shock and strut replacement",
+      "Control arm and bushing replacement",
+      "Tie rod and front-end parts",
+      "Ball joint replacement",
+      "Steering diagnosis",
+      "Wheel alignment after repairs",
+      "Explanation of what we found"
+    ],
+    "signs": [
+      { "title": "Clunks over bumps", "text": "A knock or clunk from underneath when you drive over bumps or potholes." },
+      { "title": "Bouncy or floaty ride", "text": "The car keeps bouncing after a bump." },
+      { "title": "Nose dives when braking", "text": "The front end dips heavily when you brake." },
+      { "title": "Loose or wandering steering", "text": "The car drifts and needs constant correction." },
+      { "title": "Uneven tire wear", "text": "Worn suspension parts can wear tires in odd patterns." },
+      { "title": "Pulling or vibration", "text": "A shake or pull that comes and goes." }
+    ],
+    "process": [
+      { "title": "Describe the symptoms", "text": "Tell us where the noise comes from and when it happens." },
+      { "title": "Inspect underneath", "text": "We lift the car and check the suspension and steering parts." },
+      { "title": "Explained in plain words", "text": "We show you what is worn and what it needs. Work starts after your go-ahead." },
+      { "title": "Repair and align", "text": "We replace the parts and recommend an alignment where needed." }
+    ],
+    "timeline": "Inspections are quick. Repairs depend on the parts needed, so call for an estimate.",
+    "vehicleNotes": {
+      "intro": "Suspension designs vary a lot between makes.",
+      "german": "German cars often have complex suspension. Tell us the model.",
+      "other": "Trucks, SUVs, cars and imports are all welcome."
+    },
+    "faqs": [
+      { "q": "What causes clunking noises?", "a": "Worn ball joints, tie rods, bushings, struts or sway bar links are common causes. We inspect to find which." },
+      { "q": "Do I need an alignment after suspension work?", "a": "Often, yes. We will tell you when we do the job." },
+      { "q": "How much does suspension repair cost?", "a": "It depends on the vehicle and which parts are worn, so call (469) 206-6834 for a quote." },
+      { "q": "Is it safe to drive with worn suspension?", "a": "It depends on the part. Loose steering or a failed part is a reason to stop and call us." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Do you work on German cars?", "a": "Yes. We work on all makes and models, including German vehicles." }
+    ],
+    "gallery": [
+      { "alt": "Car front suspension with strut and coil spring visible", "caption": "Strut and spring (illustrative photo)" },
+      { "alt": "Mechanic working on suspension parts under a raised car", "caption": "Under the car (illustrative photo)" },
+      { "alt": "Steering rack and tie rod on a car", "caption": "Steering parts (illustrative photo)" },
+      { "alt": "Car driving over a rough road surface", "caption": "Rough roads (illustrative photo)" }
+    ],
+    "related": ["wheel-alignment", "tires", "brake-service"],
+    "cta": { "headline": "Hear a clunk? Bring it in.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": [],
+    "symptoms": [
+      { "label": "Clunking over bumps" },
+      { "label": "Bouncy ride or loose steering" }
+    ]
+  },
+
+  "body-work": {
+    "name": "Body Work",
+    "short": "Body work",
+    "bookValue": "Body work",
+    "tagline": "Dents and damage handled in the same shop as your repairs",
+    "metaTitle": "Auto Body Work in Mesquite, TX | Kingz",
+    "metaDescription": "Auto body work in Mesquite, TX. Dents, scrapes and panel repairs handled by Kingz Auto Care. Call (469) 206-6834 for a quote.",
+    "heroHeadline": "Body work in Mesquite",
+    "heroSub": "Dents, scrapes and panel damage, handled in the same shop as your mechanical repairs.",
+    "hero": { "alt": "Technician sanding a car body panel in a repair shop" },
+    "intro": "A dent or scrape does not need to be a big job to be annoying. Bring the car in, show us the damage and we will tell you what it needs. Call for a quote, because damage varies a lot.",
+    "facts": [
+      { "k": "Work", "v": "Dents, scrapes and panel repair" },
+      { "k": "Vehicles", "v": "All makes and models" },
+      { "k": "Pricing", "v": "Call for a quote" },
+      { "k": "Visit", "v": "Walk-ins welcome" }
+    ],
+    "whatWeDo": [
+      "Dent repair",
+      "Scrape and scuff repair",
+      "Panel repair",
+      "Touch-ups",
+      "Bumper repairs",
+      "Mechanical repairs in the same shop",
+      "Assessment of the damage",
+      "Explanation of options"
+    ],
+    "signs": [
+      { "title": "A dent", "text": "From parking lot dings to bigger dents." },
+      { "title": "Scrapes and scuffs", "text": "Paint damage from a wall, a pole or another car." },
+      { "title": "Bumper damage", "text": "Cracks, scuffs or a loose bumper cover." },
+      { "title": "Damage after a minor collision", "text": "Even a small bump can hide damage underneath." },
+      { "title": "Rust spots", "text": "Small spots can spread if left alone." },
+      { "title": "Faded or chipped paint", "text": "Chips can let moisture in." }
+    ],
+    "process": [
+      { "title": "Show us the damage", "text": "Bring the car in or call and describe it." },
+      { "title": "Assess it", "text": "We look at the damage and what is behind it." },
+      { "title": "Options explained", "text": "We tell you what the repair involves. Work starts after your go-ahead." },
+      { "title": "Repair and check", "text": "We do the work and check the result with you." }
+    ],
+    "timeline": "It depends on the damage, so call for an idea of what to expect.",
+    "vehicleNotes": {
+      "intro": "Panels and materials differ between makes.",
+      "german": "German cars can have aluminum or complex panels. Tell us the model.",
+      "other": "Trucks, SUVs, cars and imports are all welcome."
+    },
+    "faqs": [
+      { "q": "What body work do you do?", "a": "Dents, scrapes, panel repairs and touch-ups. Call and describe the damage." },
+      { "q": "How much does body work cost?", "a": "It depends on the damage, so call (469) 206-6834 for a quote." },
+      { "q": "Can you do mechanical repairs at the same time?", "a": "Yes. We handle body work in the same shop as your repairs." },
+      { "q": "Do I need an appointment?", "a": "No. Walk-ins are welcome." },
+      { "q": "Can you fix a small dent?", "a": "Bring it in and we will tell you what it needs." }
+    ],
+    "gallery": [
+      { "alt": "Close-up of a dent on a car door panel", "caption": "Dented panel (illustrative photo)" },
+      { "alt": "Technician sanding a car panel before repair", "caption": "Panel prep (illustrative photo)" },
+      { "alt": "Car bumper with scuffed paint", "caption": "Bumper damage (illustrative photo)" },
+      { "alt": "Glossy finished car body panel reflecting light", "caption": "Finished panel (illustrative photo)" }
+    ],
+    "related": ["complete-auto-repair", "suspension-and-steering", "german-vehicle-service"],
+    "cta": { "headline": "Dented? Bring it in and we will look.", "text": "Walk-ins welcome. Call for a quote." },
+    "warningLights": [],
+    "symptoms": [
+      { "label": "A dent, scrape or scuffed bumper" }
+    ]
+  }
+}

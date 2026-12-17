@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14233f"/><stop offset="1" stop-color="#0b0c0f"/></linearGradient>
+<pattern id="p" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><path d="M0 0H60" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#g)"/><rect width="1200" height="800" fill="url(#p)"/>
+<rect x="530" y="330" width="140" height="140" fill="none" stroke="#ffd21a" stroke-width="6"/>
+<path d="M570 400H630M600 370V430" stroke="#ffd21a" stroke-width="6"/>
+<text x="600" y="520" text-anchor="middle" font-family="monospace" font-size="30" fill="#ffffff" fill-opacity=".7" letter-spacing="3">PHOTO NEEDED · PERFORMANCE-PARTS-AND-TUNING/G2</text></svg>

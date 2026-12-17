@@ -1,0 +1,10 @@
+# Pages, styles and scripts are re-checked on every visit, so a new deploy shows up straight away.
+# Pictures and fonts can be kept for a month.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js|xml|php)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(webp|svg|png|jpg|jpeg|ico|woff2)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>

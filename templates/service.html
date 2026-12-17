@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{metaTitle}}</title>
+<meta name="description" content="{{metaDescription}}">
+{{{robotsMeta}}}
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kingz Auto Care">
+<meta property="og:title" content="{{metaTitle}}">
+<meta property="og:description" content="{{metaDescription}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="{{heroSrc}}" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/services.css?v=20261215">
+{{{jsonLd}}}
+</head>
+<body class="page-service" data-service="{{slug}}">
+{{>header}}
+<main id="main">
+
+<!-- 1-2. HERO + BREADCRUMB -->
+<section class="shero" id="top">
+  <img class="shero-img" src="{{heroSrc}}" alt="{{heroAlt}}" width="{{heroW}}" height="{{heroH}}" fetchpriority="high" decoding="async">
+  <div class="shero-shade" aria-hidden="true"></div>
+  <div class="wrap shero-in">
+    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/index.html">Home</a><span>›</span><a href="/services/">Services</a><span>›</span><span aria-current="page">{{short}}</span></nav>
+    <p class="pill mono"><i class="blink"></i>Mesquite, TX · Walk-ins welcome</p>
+    <h1>{{heroHeadline}}</h1>
+    <p class="lead">{{heroSub}}</p>
+    <a class="rating" href="{{map}}" target="_blank" rel="noopener" data-track="rating">
+      <span class="stars" style="--v:96%" aria-hidden="true"></span>
+      <span><b>{{rating}}</b> · {{reviews}} Google reviews</span>
+    </a>
+    <span class="open-badge mono" data-open-badge>Checking hours…</span>
+    <div class="actions">
+      <a class="btn btn-yellow btn-xl" href="tel:{{tel}}" data-track="call-hero"><svg class="ico" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>Call {{phone}}</a>
+      <a class="btn btn-line btn-xl" href="/book.html?service={{slug}}" data-track="book-hero">Book a Visit <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. STICKY IN-PAGE NAV -->
+<nav class="subnav mono" id="subnav" aria-label="On this page">
+  <div class="wrap subnav-row">
+    <a href="#overview">Overview</a><a href="#what-we-do">What We Do</a><a href="#signs">Signs</a><a href="#process">Process</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="#book" class="subnav-book">Book</a>
+  </div>
+</nav>
+
+<!-- 4. OVERVIEW -->
+<section class="section light" id="overview">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Overview</span><span>{{name}}</span></div>
+    <div class="split-grid">
+      <div>
+        <h2 data-reveal>{{tagline}}</h2>
+        <p class="lead" data-reveal>{{intro}}</p>
+        <p data-reveal><b>Typical timeline:</b> {{timeline}}</p>
+        <div class="actions" data-reveal>
+          <a class="btn btn-dark" href="/book.html?service={{slug}}" data-track="book-overview">Book this service <span class="arrow">→</span></a>
+          <a class="btn btn-line-d" href="tel:{{tel}}" data-track="call-overview">Call for a quote</a>
+        </div>
+      </div>
+      <dl class="facts" data-reveal>{{{factItems}}}</dl>
+    </div>
+
+    <div class="vehicle" id="vehicle" data-reveal>
+      <div class="vehicle-head"><span class="mono">Your vehicle</span><h3>What do you drive?</h3></div>
+      <label class="vehicle-pick"><span class="sr">Choose your make</span>
+        <select id="makePick" aria-describedby="makeNote"><option value="">Choose your make…</option>{{{makeOptions}}}</select>
+      </label>
+      <p class="vehicle-note" id="makeNote" role="status" aria-live="polite">{{vehicleIntro}}</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHAT WE DO -->
+<section class="section dark" id="what-we-do">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">What we do</span><span>01 — The work</span></div>
+    <div class="split-grid wwd">
+      <div>
+        <h2 data-split>{{name}}</h2>
+        <p data-reveal>{{vehicleNotesText}}</p>
+      </div>
+      <ul class="ticks ticks-d wwd-list" data-reveal>{{{whatWeDoItems}}}</ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. SIGNS -->
+<section class="section light" id="signs">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Signs</span><span>02 — You may need this if…</span></div>
+    <h2 data-split>You may need this if…</h2>
+    <div class="signs">{{{signItems}}}</div>
+    {{{warningLightsBlock}}}
+    <div class="checker" id="checker" data-reveal>
+      <div class="checker-head"><span class="mono">Symptom checker</span><h3>What is your car doing?</h3></div>
+      <div class="chips" role="group" aria-label="Pick what your car is doing" id="chips"></div>
+      <div class="checker-out" id="checkerOut" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. PROCESS -->
+<section class="section steel" id="process">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Process</span><span>03 — How the job goes</span></div>
+    <h2 data-split>How the job goes</h2>
+    <ol class="bays">{{{processItems}}}</ol>
+  </div>
+</section>
+
+<!-- 8. GALLERY -->
+<section class="section dark" id="gallery">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Gallery</span><span>04 — Illustrative photos</span></div>
+    <h2 data-split>{{short}} in pictures</h2>
+    <p data-reveal class="gal-note">Photos show example parts and vehicles for illustration. They are not Kingz Auto Care customer cars.</p>
+    <div class="gal">{{{galleryItems}}}</div>
+  </div>
+</section>
+<dialog class="lb" id="lightbox" aria-label="Photo viewer">
+  <button class="lb-x mono" type="button" id="lbClose" aria-label="Close photo viewer">Close ✕</button>
+  <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Previous photo">←</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption class="mono" id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Next photo">→</button>
+</dialog>
+
+<!-- 9. REVIEWS -->
+<section class="section yellow" id="reviews">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Reviews</span><span>05 — What drivers say</span></div>
+    <div class="review-grid">
+      <div class="score" data-reveal>
+        <b>{{rating}}</b>
+        <span class="stars" style="--v:96%" aria-label="{{rating}} out of 5 stars"></span>
+        <p>{{reviews}} reviews on Google</p>
+        <a class="btn btn-dark" href="{{map}}" target="_blank" rel="noopener" data-track="reviews-google">Read them on Google <span class="arrow">→</span></a>
+      </div>
+      <div class="review-cards">
+        <figure class="quote" data-reveal>
+          <blockquote>“Tony had great customer service and the mechanics did a great job”</blockquote>
+          <figcaption class="mono">Matthew · Google review</figcaption>
+        </figure>
+        <article class="theme" data-reveal><b>Fast service</b><p>Reviewers describe getting in and out quickly, including alignments and parts delivered the same visit.</p></article>
+        <article class="theme" data-reveal><b>Fair prices</b><p>Pricing on alignments and other services comes up as a reason people recommend the shop.</p></article>
+        <article class="theme" data-reveal><b>Clear explanations</b><p>Customers say the team took time to explain what their brakes, tires and other parts needed.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10. FAQ -->
+<section class="section light" id="faq">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">FAQs</span><span>06 — Good to know</span></div>
+    <div class="faq-grid">
+      <div class="faq-side">
+        <h2 data-split>Questions about {{short}}</h2>
+        <p data-reveal>Still unsure? One call is the fastest way to get an answer.</p>
+        <div class="actions" data-reveal><a class="btn btn-dark" href="tel:{{tel}}" data-track="call-faq">{{phone}}</a></div>
+      </div>
+      <div class="faqs">{{{faqItems}}}</div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. RELATED -->
+<section class="section dark" id="related">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Related</span><span>07 — More from the shop</span></div>
+    <h2 data-split>Related services</h2>
+    <div class="rel">{{{relatedItems}}}</div>
+  </div>
+</section>
+
+<!-- 12-13. REQUEST FORM + HOURS + MAP -->
+<section class="section steel" id="book">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Request</span><span>08 — Book or ask a question</span></div>
+    <h2 data-split>Tell us what your car is doing</h2>
+    <div class="contact-grid">
+      <form class="form" id="reqForm" data-reveal data-service-name="{{name}}" novalidate>
+        <label><span>Your name</span><input name="name" autocomplete="name" required></label>
+        <label><span>Phone number</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+        <label><span>Vehicle year</span><input name="year" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="e.g. 2018"></label>
+        <label><span>Make</span><select name="make" id="reqMake"><option value="">Choose…</option>{{{makeOptions}}}</select></label>
+        <label class="full"><span>Model</span><input name="model" autocomplete="off"></label>
+        <label class="full"><span>What is happening?</span><textarea name="message" rows="3"></textarea></label>
+        <div class="full actions">
+          <button class="btn btn-yellow" type="submit" value="sms" data-track="request-text">Send as text <span class="arrow">→</span></button>
+          <button class="btn btn-line" type="submit" value="email" data-track="request-email">Send as email</button>
+        </div>
+        <p class="full form-note" id="reqNote" role="status" aria-live="polite">This opens your own text or email app with the message filled in, ready to send. It mentions {{name}}.</p>
+      </form>
+      <div class="hours" data-reveal>
+        <div class="open-sign" data-open-sign><span class="mono">Right now</span><b>See hours below</b></div>
+        <table>
+          <caption class="sr">Opening hours, Central Time</caption>
+          <tbody>{{{hoursRows}}}</tbody>
+        </table>
+        <address>{{street}}<br>{{city}}, {{region}} {{zip}}<br><a href="tel:{{tel}}">{{phone}}</a><br><a href="mailto:{{email}}">{{email}}</a></address>
+      </div>
+    </div>
+  </div>
+  <div class="map" data-reveal="fade">
+    <iframe title="Map to Kingz Auto Care" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3352.4795931841313!2d-96.6574017!3d32.8325512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864ea77fef3ae5a1%3A0x3ee00e52c8a2bb79!2sKINGZ%20AUTO%20CARE!5e0!3m2!1sen!2s!4v1796659949120!5m2!1sen!2s" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
+
+<!-- 14. FINAL CTA -->
+<section class="cta" id="cta">
+  <div class="wrap">
+    <h2 data-split>{{ctaHeadline}}</h2>
+    <p data-reveal>{{ctaText}}</p>
+    <div class="actions center" data-reveal>
+      <a class="btn btn-dark btn-xl" href="tel:{{tel}}" data-track="call-cta">Call now</a>
+      <a class="btn btn-light btn-xl" href="/book.html?service={{slug}}" data-track="book-cta">Book a visit <span class="arrow">→</span></a>
+      {{{grouponButton}}}
+    </div>
+  </div>
+  <div class="cta-road" aria-hidden="true"><div class="cta-drive"><img src="/assets/img/cars/car-q7.webp" alt="" width="1400" height="494" loading="lazy"></div></div>
+</section>
+</main>
+{{>footer}}
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="/assets/js/services-data.js?v=20261215" defer></script>
+<script src="/assets/js/pages.js?v=20261215" defer></script>
+<script src="/assets/js/services.js?v=20261215" defer></script>
+</body>
+</html>

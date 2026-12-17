@@ -9,6 +9,7 @@ const PHONE = '(469) 206-6834', TEL = '+14692066834', EMAIL = 'Kingzauto5151@gma
 const MAP = 'https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57';
 const ico = '<svg class="ico" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>';
 
+const SVC_PAGES = Object.entries(JSON.parse(fs.readFileSync(path.join(root, 'data', 'services.json'), 'utf8')));
 const SERVICES = [
   ['Engine repair or rebuild', 'Engine repair & rebuilds', 'Diagnosis, repair and full rebuilds when the engine needs more than a part.', 'studio-bmw5.webp', ['Knocking, ticking or loss of power', 'Overheating, oil leaks or smoke', 'Check-engine light diagnosis', 'Full engine rebuilds']],
   ['Transmission repair or rebuild', 'Transmission repair & rebuilds', 'Slipping, hard shifts or no gear at all. Repair or rebuild.', 'shop-lift.webp', ['Slipping or delayed gears', 'Hard or rough shifting', 'Fluid leaks and burnt smell', 'Full transmission rebuilds']],
@@ -25,7 +26,8 @@ const SERVICES = [
 ];
 const serviceOptions = ['Not sure yet', ...SERVICES.map(s => s[0])];
 
-const NAV = [['about.html', 'About'], ['services.html', 'Services'], ['index.html#process', 'Process'], ['index.html#reviews', 'Reviews'], ['book.html', 'Book'], ['contact.html', 'Contact']];
+const svcLinks = () => SVC_PAGES.map(([slug, s]) => `<a href="services/${slug}/">${s.short.replace('&', '&amp;')}</a>`).join('');
+const NAV = [['about.html', 'About'], ['services/', 'Services'], ['index.html#process', 'Process'], ['index.html#reviews', 'Reviews'], ['book.html', 'Book'], ['contact.html', 'Contact']];
 
 const head = (p) => `<!doctype html>
 <html lang="en-US">
@@ -41,8 +43,8 @@ const head = (p) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215">
+<link rel="stylesheet" href="assets/css/pages.css?v=20261215">
 </head>
 <body class="page-${p.slug}">
 <div class="loader" id="loader" aria-hidden="true">
@@ -67,12 +69,12 @@ const head = (p) => `<!doctype html>
   </div>
   <div class="wrap">
     <div class="bar">
-      <a class="logo" href="index.html" aria-label="Kingz Auto Care, home">
+      <a class="logo" href="/" aria-label="Kingz Auto Care, home">
         <span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span>
         <span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span>
       </a>
       <nav class="nav" aria-label="Main">
-        ${NAV.map(([h, t]) => `<a href="${h}"${h === p.slug + '.html' ? ' class="on" aria-current="page"' : ''}>${t}</a>`).join('')}
+        ${NAV.map(([h, t]) => h === 'services/' ? `<div class="nav-dd"><a href="services/">Services</a><div class="dd">${svcLinks()}<a class="dd-all" href="services/">All services →</a></div></div>` : `<a href="${h}"${h === p.slug + '.html' ? ' class="on" aria-current="page"' : ''}>${t}</a>`).join('')}
       </nav>
       <a class="btn btn-yellow head-call" href="tel:${TEL}">${ico}<span class="head-call-num">${PHONE}</span></a>
       <button class="shift" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
@@ -88,15 +90,16 @@ const head = (p) => `<!doctype html>
   <div class="menu-body wrap">
     <div class="menu-head"><span class="mono">Pick a bay</span><button type="button" class="menu-close mono" id="menuClose">Close ✕</button></div>
     <nav class="menu-bays">
-      <a href="index.html"><em>Bay 01</em><b>Home</b></a>
+      <a href="/"><em>Bay 01</em><b>Home</b></a>
       <a href="about.html"><em>Bay 02</em><b>About us</b></a>
-      <a href="services.html"><em>Bay 03</em><b>Services</b></a>
+      <a href="services/"><em>Bay 03</em><b>Services</b></a>
       <a href="index.html#process"><em>Bay 04</em><b>Our process</b></a>
       <a href="index.html#reviews"><em>Bay 05</em><b>Reviews</b></a>
       <a href="book.html"><em>Bay 06</em><b>Book a visit</b></a>
       <a href="contact.html"><em>Bay 07</em><b>Contact &amp; hours</b></a>
       <a href="index.html#faq"><em>Bay 08</em><b>FAQs</b></a>
     </nav>
+    <div class="menu-services"><span class="mono">Services</span>${svcLinks()}</div>
     <div class="menu-foot">
       <a class="btn btn-yellow" href="tel:${TEL}">Call ${PHONE}</a>
       <a class="btn btn-line" href="${MAP}" target="_blank" rel="noopener">Get directions</a>
@@ -151,19 +154,20 @@ const foot = `
 <footer class="footer">
   <div class="wrap foot-grid">
     <div>
-      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span><span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span></a>
+      <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span><span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span></a>
       <p>Auto repair shop in Mesquite, Texas. All makes and models.</p>
       ${SOCIAL}
     </div>
-    <div><h4>Explore</h4><a href="about.html">About us</a><a href="services.html">Services</a><a href="index.html#process">Our process</a><a href="index.html#reviews">Reviews</a><a href="index.html#faq">FAQs</a></div>
-    <div><h4>Get in touch</h4><a href="book.html">Book a visit</a><a href="contact.html">Contact &amp; hours</a><a href="tel:${TEL}">${PHONE}</a><a href="mailto:${EMAIL}">Email us</a></div>
+    <div><h4>Explore</h4><a href="about.html">About us</a><a href="services/">All services</a><a href="index.html#process">Our process</a><a href="index.html#reviews">Reviews</a><a href="index.html#faq">FAQs</a><a href="book.html">Book a visit</a><a href="contact.html">Contact page</a></div>
+    <div><h4>Services</h4>${SVC_PAGES.map(([slug, s]) => `<a href="services/${slug}/">${s.short.replace('&', '&amp;')}</a>`).join('')}</div>
     <div><h4>Visit</h4><p>5151 Gus Thomasson Rd<br>Mesquite, TX 75150</p><a href="https://www.facebook.com/kingzautocare" target="_blank" rel="noopener">Facebook</a><a href="https://www.groupon.com/deals/kingz-auto-care-1" target="_blank" rel="noopener">Groupon deals</a></div>
   </div>
   <div class="wrap foot-base mono"><span>© <span id="year">2026</span> Kingz Auto Care</span><span class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span><a href="#top">Back to top ↑</a></div>
 </footer>
 <div class="dock"><a href="tel:${TEL}" class="dock-call">Call now</a><a href="book.html">Book a visit</a></div>
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="assets/js/pages.js" defer></script>
+<script src="assets/js/services-data.js?v=20261215" defer></script>
+<script src="assets/js/pages.js?v=20261215" defer></script>
 </body>
 </html>
 `;
@@ -204,43 +208,6 @@ const form = (kind) => `
 
 const pages = {};
 
-/* ---------- SERVICES ---------- */
-pages.services = {
-  title: 'Services | Kingz Auto Care, Mesquite TX',
-  desc: 'Engine and transmission rebuilds, German and performance work, oil changes, tires, alignment, brakes, coolant, suspension and body work in Mesquite, TX.',
-  body: () => hero('What we fix', 'Every service, one roof, one phone number', 'From a quick oil change to a full engine or transmission rebuild. Pick a service to book it, or call and describe the problem.',
-    `<div class="actions" data-reveal><a class="btn btn-yellow btn-xl" href="book.html">Book a visit <span class="arrow">→</span></a><a class="btn btn-line btn-xl" href="tel:${TEL}">${ico}${PHONE}</a></div>`) + `
-<div class="ticker" aria-hidden="true"><div class="ticker-row" data-marquee>${['Engine rebuilds', 'Transmissions', 'German engineering', 'Performance parts', 'Oil change', 'Alignment', 'New & used tires', 'Brakes', 'Coolant flush', 'Suspension', 'Body work'].map(s => `<span>${s.replace('&', '&amp;')}</span>`).join('')}</div><div class="tread"></div></div>
-<section class="section dark">
-  <div class="wrap">
-    ${crumbs('Services')}
-    <div class="rule mono"><span class="label">Our services</span><span>12 services</span></div>
-    <div class="svc-list">
-      ${SERVICES.map(([val, name, blurb, img, bullets], i) => `
-      <article class="svc-row${i % 2 ? ' flip' : ''}" id="s${i + 1}" data-reveal>
-        <figure class="svc-photo" data-tilt><img src="assets/img/${img.startsWith('shop') ? '' : 'cars/'}${img}" alt="" width="720" height="480" loading="lazy"><span class="num mono">${String(i + 1).padStart(2, '0')}</span><i class="scan"></i></figure>
-        <div class="svc-info">
-          <h2>${name.replace('&', '&amp;')}</h2>
-          <p class="lead">${blurb}</p>
-          <ul class="ticks ticks-d">${bullets.map(b => `<li>${b}</li>`).join('')}</ul>
-          <div class="actions"><a class="btn btn-yellow" href="book.html?service=${encodeURIComponent(val)}">Book this <span class="arrow">→</span></a><a class="btn btn-line" href="contact.html?service=${encodeURIComponent(val)}">Ask a question</a></div>
-        </div>
-      </article>`).join('')}
-    </div>
-  </div>
-</section>
-<section class="section light notes">
-  <div class="wrap">
-    <div class="rule mono"><span class="label">Good to know</span><span>Before you visit</span></div>
-    <div class="notes-grid">
-      <div data-reveal><h3>Not sure what it needs?</h3><p>Call and describe the noise, light or shake. We will tell you which service fits, then explain what it needs before any work starts.</p></div>
-      <div data-reveal><h3>All makes and models</h3><p>Domestic, Asian and European vehicles, with a particular interest in German and performance cars.</p></div>
-      <div data-reveal><h3>Walk-ins welcome</h3><p>You do not need an appointment. Booking a visit just lets us plan for you.</p></div>
-    </div>
-  </div>
-</section>` + cta('Ready when you are.')
-};
-
 /* ---------- ABOUT ---------- */
 pages.about = {
   title: 'About | Kingz Auto Care, Mesquite TX',
@@ -256,7 +223,7 @@ pages.about = {
         <p class="lead" data-reveal>We work on all makes and models, from a quick oil change to a complete engine or transmission rebuild.</p>
         <p data-reveal>Drive in, tell us what the car is doing, and we explain what it needs before the work starts. Google reviewers mention fast service, fair prices and clear explanations.</p>
         <ul class="ticks" data-reveal><li>All makes and models</li><li>German vehicles</li><li>Performance work</li><li>Open 7 days a week</li></ul>
-        <div class="actions" data-reveal><a class="btn btn-dark" href="services.html">See our services <span class="arrow">→</span></a><a class="btn btn-line-d" href="contact.html">Visit the shop</a></div>
+        <div class="actions" data-reveal><a class="btn btn-dark" href="services/">See our services <span class="arrow">→</span></a><a class="btn btn-line-d" href="contact.html">Visit the shop</a></div>
       </div>
       <figure class="frame" data-reveal="wipe"><img src="assets/img/shop-bays.webp" alt="The service bays at Kingz Auto Care" width="1200" height="900" loading="lazy"><figcaption class="mono">5151 Gus Thomasson Rd</figcaption></figure>
     </div>
@@ -396,10 +363,20 @@ pages['404'] = {
     <p class="big404" aria-hidden="true"><span>4</span><span class="wheel"><i></i></span><span>4</span></p>
     <h1 data-split>Wrong turn</h1>
     <p class="lead" data-reveal>We could not find that page. Let us get you back on the road.</p>
-    <div class="actions center" data-reveal><a class="btn btn-yellow btn-xl" href="index.html">Home</a><a class="btn btn-line btn-xl" href="services.html">Our services <span class="arrow">→</span></a><a class="btn btn-line btn-xl" href="tel:${TEL}">${ico}${PHONE}</a></div>
+    <div class="actions center" data-reveal><a class="btn btn-yellow btn-xl" href="index.html">Home</a><a class="btn btn-line btn-xl" href="services/">Our services <span class="arrow">→</span></a><a class="btn btn-line btn-xl" href="tel:${TEL}">${ico}${PHONE}</a></div>
   </div>
 </section>`
 };
+
+/* services.html now just forwards to the generated /services/ overview (built by `node build.mjs`). */
+fs.writeFileSync(path.join(root, 'services.html'), `<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><title>Services | Kingz Auto Care</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="services/">
+<meta http-equiv="refresh" content="0; url=services/">
+<script>location.replace('services/' + location.search);</script></head>
+<body><p><a href="services/">Our services</a></p></body></html>
+`);
 
 for (const [slug, p] of Object.entries(pages)) {
   const html = head({ ...p, slug }) + p.body() + foot;

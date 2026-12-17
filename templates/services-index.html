@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{metaTitle}}</title>
+<meta name="description" content="{{metaDescription}}">
+{{{robotsMeta}}}
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kingz Auto Care">
+<meta property="og:title" content="{{metaTitle}}">
+<meta property="og:description" content="{{metaDescription}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{ogImage}}">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261215">
+<link rel="stylesheet" href="/assets/css/services.css?v=20261215">
+{{{jsonLd}}}
+</head>
+<body class="page-services-index">
+{{>header}}
+<main id="main">
+<section class="phero" id="top">
+  <div class="phero-bg" aria-hidden="true"><i class="glow g1"></i><i class="glow g2"></i><i class="grid"></i></div>
+  <div class="wrap phero-in">
+    <p class="pill mono"><i class="blink"></i>What we fix</p>
+    <h1 data-split>Every service, one roof, one phone number</h1>
+    <p class="lead" data-reveal>From a quick oil change to a full engine or transmission rebuild. Pick a service for the details, or tell us what your car is doing and we will point you to the right one.</p>
+    <div class="actions" data-reveal><a class="btn btn-yellow btn-xl" href="/book.html" data-track="book-hero">Book a visit <span class="arrow">→</span></a><a class="btn btn-line btn-xl" href="tel:{{tel}}" data-track="call-hero">Call {{phone}}</a></div>
+  </div>
+  <div class="phero-road" aria-hidden="true">
+    <div class="phero-car"><img src="/assets/img/cars/car-bmw7.webp" alt="" width="1400" height="412"><i class="hl"></i></div>
+    <div class="phero-lane"></div>
+  </div>
+</section>
+
+<section class="section light" id="checker-section">
+  <div class="wrap">
+    <nav class="crumbs mono" aria-label="Breadcrumb"><a href="/index.html">Home</a><span>›</span><span aria-current="page">Services</span></nav>
+    <div class="rule mono"><span class="label">Not sure?</span><span>Symptom checker</span></div>
+    <div class="checker" id="checker" data-reveal>
+      <div class="checker-head"><span class="mono">Symptom checker</span><h3>What is your car doing?</h3></div>
+      <div class="chips" role="group" aria-label="Pick what your car is doing" id="chips"></div>
+      <div class="checker-out" id="checkerOut" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="all-services">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">All services</span><span>{{count}} services</span></div>
+    <div class="svc-grid">{{{cards}}}</div>
+  </div>
+</section>
+
+<section class="section light notes">
+  <div class="wrap">
+    <div class="rule mono"><span class="label">Good to know</span><span>Before you visit</span></div>
+    <div class="notes-grid">
+      <div data-reveal><h3>Not sure what it needs?</h3><p>Call and describe the noise, light or shake. We will tell you which service fits, then explain what it needs before any work starts.</p></div>
+      <div data-reveal><h3>All makes and models</h3><p>Domestic, Asian and European vehicles, with a particular interest in German and performance cars.</p></div>
+      <div data-reveal><h3>Walk-ins welcome</h3><p>You do not need an appointment. Booking a visit just lets us plan for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="cta">
+  <div class="wrap">
+    <h2 data-split>Ready when you are.</h2>
+    <p data-reveal>Walk-ins welcome, 7 days a week. Call for a quote.</p>
+    <div class="actions center" data-reveal>
+      <a class="btn btn-dark btn-xl" href="tel:{{tel}}" data-track="call-cta">Call now</a>
+      <a class="btn btn-light btn-xl" href="/book.html" data-track="book-cta">Book a visit <span class="arrow">→</span></a>
+    </div>
+  </div>
+  <div class="cta-road" aria-hidden="true"><div class="cta-drive"><img src="/assets/img/cars/car-q7.webp" alt="" width="1400" height="494" loading="lazy"></div></div>
+</section>
+</main>
+{{>footer}}
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="/assets/js/services-data.js?v=20261215" defer></script>
+<script src="/assets/js/pages.js?v=20261215" defer></script>
+<script src="/assets/js/services.js?v=20261215" defer></script>
+</body>
+</html>

@@ -9,7 +9,7 @@
   /* loader */
   const loader = $('#loader');
   const hideLoader = () => loader && loader.classList.add('done');
-  addEventListener('load', () => setTimeout(hideLoader, 650));
+  addEventListener('load', () => setTimeout(hideLoader, Math.max(650, 1650 - performance.now())));
   setTimeout(hideLoader, 2200);
 
   /* split headlines */
@@ -165,8 +165,11 @@
     const want = new URLSearchParams(location.search).get('service');
     const sel = $('#serviceSelect');
     if (want && sel) {
-      const opt = [...sel.options].find(o => o.value === want);
-      if (opt) sel.value = want;
+      /* ?service= can be the exact option text or a service-page slug (map comes from assets/js/services-data.js) */
+      const svc = window.KINGZ && window.KINGZ.services[want];
+      const value = svc ? svc.bookValue : want;
+      const opt = [...sel.options].find(o => o.value === value);
+      if (opt) sel.value = value;
     }
     const day = form.elements.day;
     if (day) day.min = new Date().toISOString().slice(0, 10);

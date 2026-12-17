@@ -12,8 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="stylesheet" href="assets/css/vehicles.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261215">
+<link rel="stylesheet" href="assets/css/vehicles.css?v=20261215">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"AutoRepair","name":"Kingz Auto Care","telephone":"+1-469-206-6834","email":"Kingzauto5151@gmail.com",
 "address":{"@type":"PostalAddress","streetAddress":"5151 Gus Thomasson Rd","addressLocality":"Mesquite","addressRegion":"TX","postalCode":"75150","addressCountry":"US"},
@@ -49,12 +49,12 @@
   </div>
   <div class="wrap">
     <div class="bar">
-      <a class="logo" href="#top" aria-label="Kingz Auto Care, home">
+      <a class="logo" href="/" aria-label="Kingz Auto Care, home">
         <span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span>
         <span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span>
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="book.html">Book</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><div class="nav-dd"><a href="services/">Services</a><div class="dd"><a href="services/engine-and-transmission-repair/">Engine &amp; transmission</a><a href="services/complete-auto-repair/">Complete auto repair</a><a href="services/german-vehicle-service/">German vehicles</a><a href="services/performance-parts-and-tuning/">Performance work</a><a href="services/quick-oil-change/">Quick oil change</a><a href="services/wheel-alignment/">Wheel alignment</a><a href="services/tires/">New &amp; used tires, repair</a><a href="services/brake-service/">Brakes &amp; fluid flush</a><a href="services/coolant-flush/">Coolant flush</a><a href="services/suspension-and-steering/">Suspension &amp; steering</a><a href="services/body-work/">Body work</a><a class="dd-all" href="services/">All services →</a></div></div><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="book.html">Book</a><a href="#contact">Contact</a>
       </nav>
       <a class="btn btn-yellow head-call" href="tel:+14692066834"><svg class="ico" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span class="head-call-num">(469) 206-6834</span></a>
       <button class="shift" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
@@ -76,7 +76,7 @@
     </div>
     <nav class="menu-bays">
       <a href="#about"><em>Bay 01</em><b>About us</b></a>
-      <a href="#services"><em>Bay 02</em><b>Services</b></a>
+      <a href="services/"><em>Bay 02</em><b>Services</b></a>
       <a href="book.html"><em>Bay 03</em><b>Book a visit</b></a>
       <a href="#process"><em>Bay 04</em><b>Our process</b></a>
       <a href="#reviews"><em>Bay 05</em><b>Reviews</b></a>
@@ -84,6 +84,7 @@
       <a href="#faq"><em>Bay 07</em><b>FAQs</b></a>
       <a href="#contact"><em>Bay 08</em><b>Contact &amp; hours</b></a>
     </nav>
+    <div class="menu-services"><span class="mono">Services</span><a href="services/engine-and-transmission-repair/">Engine &amp; transmission</a><a href="services/complete-auto-repair/">Complete auto repair</a><a href="services/german-vehicle-service/">German vehicles</a><a href="services/performance-parts-and-tuning/">Performance work</a><a href="services/quick-oil-change/">Quick oil change</a><a href="services/wheel-alignment/">Wheel alignment</a><a href="services/tires/">New &amp; used tires, repair</a><a href="services/brake-service/">Brakes &amp; fluid flush</a><a href="services/coolant-flush/">Coolant flush</a><a href="services/suspension-and-steering/">Suspension &amp; steering</a><a href="services/body-work/">Body work</a></div>
     <div class="menu-foot">
       <a class="btn btn-yellow" href="tel:+14692066834">Call (469) 206-6834</a>
       <a class="btn btn-line" href="https://maps.app.goo.gl/cQn2KFv1tbhhZ8j57" target="_blank" rel="noopener">Get directions</a>
@@ -180,65 +181,65 @@
       <p data-reveal>Not sure which one you need? Call and describe the noise, light or shake. We will point you to the right service.</p>
     </div>
     <div class="services">
-      <article class="svc" data-reveal data-service="Engine repair or rebuild" style="--fx:62%;--fy:40%">
+      <article class="svc" data-reveal data-service="Engine repair or rebuild" data-href="services/engine-and-transmission-repair/" style="--fx:62%;--fy:40%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-bmw5.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-piston" viewBox="0 0 64 64"><path d="M8 28H56V56H8Z"/><g class="p p1"><path d="M13 14H23V24H13ZM18 24V40"/></g><g class="p p2"><path d="M27 14H37V24H27ZM32 24V40"/></g><g class="p p3"><path d="M41 14H51V24H41ZM46 24V40"/></g><path d="M12 46H52"/></svg>
-        <h3>Engine repair &amp; rebuilds</h3><p>Diagnosis, repair and full rebuilds when the engine needs more than a part.</p>
+        <h3><a href="services/engine-and-transmission-repair/">Engine repair &amp; rebuilds</a></h3><p>Diagnosis, repair and full rebuilds when the engine needs more than a part.</p>
       </article>
-      <article class="svc" data-reveal data-service="Transmission repair or rebuild" style="--fx:50%;--fy:68%">
+      <article class="svc" data-reveal data-service="Transmission repair or rebuild" data-href="services/engine-and-transmission-repair/" style="--fx:50%;--fy:68%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-lift.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-gears" viewBox="0 0 64 64"><g transform="translate(24 26)"><g class="turn"><circle r="14" stroke-width="7" stroke-dasharray="5 6"/><circle r="9"/><circle r="3"/></g></g><g transform="translate(44 44)"><g class="turn rev"><circle r="10" stroke-width="6" stroke-dasharray="4 4"/><circle r="6"/><circle r="2"/></g></g></svg>
-        <h3>Transmission repair &amp; rebuilds</h3><p>Slipping, hard shifts or no gear at all. Repair or rebuild.</p>
+        <h3><a href="services/engine-and-transmission-repair/">Transmission repair &amp; rebuilds</a></h3><p>Slipping, hard shifts or no gear at all. Repair or rebuild.</p>
       </article>
-      <article class="svc" data-reveal data-service="General auto repair" style="--fx:50%;--fy:44%">
+      <article class="svc" data-reveal data-service="General auto repair" data-href="services/complete-auto-repair/" style="--fx:50%;--fy:44%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-exterior.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-wrench" viewBox="0 0 64 64"><g class="wn"><path d="M40 10a12 12 0 0 0-11 16L10 45a6 6 0 0 0 9 9l19-19a12 12 0 0 0 16-14l-8 8-9-2-2-9 8-8a12 12 0 0 0-3 0Z"/></g></svg>
-        <h3>Complete auto repair</h3><p>All makes and models, from warning lights to worn parts.</p>
+        <h3><a href="services/complete-auto-repair/">Complete auto repair</a></h3><p>All makes and models, from warning lights to worn parts.</p>
       </article>
-      <article class="svc" data-reveal data-service="German vehicle service" style="--fx:19%;--fy:54%">
+      <article class="svc" data-reveal data-service="German vehicle service" data-href="services/german-vehicle-service/" style="--fx:19%;--fy:54%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-bmw7.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-steer" viewBox="0 0 64 64"><g transform="translate(32 32)"><g class="s"><circle r="22"/><circle r="6"/><path d="M-22 0H-6M6 0H22M0 6V22"/></g></g></svg>
-        <h3>German vehicles</h3><p>German engineering, handled by a shop that works on it.</p>
+        <h3><a href="services/german-vehicle-service/">German vehicles</a></h3><p>German engineering, handled by a shop that works on it.</p>
       </article>
-      <article class="svc" data-reveal data-service="Performance work" style="--fx:74%;--fy:56%">
+      <article class="svc" data-reveal data-service="Performance work" data-href="services/performance-parts-and-tuning/" style="--fx:74%;--fy:56%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-a6.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-tach" viewBox="0 0 64 64"><path d="M8 46A24 24 0 0 1 56 46M12 34l5 3M32 22v6M52 34l-5 3M18 54H46"/><g transform="translate(32 46)"><path class="n" d="M0 0L-18 0" stroke="#e01b2f" stroke-width="3"/></g></svg>
-        <h3>Performance work &amp; parts</h3><p>Upgrades and performance parts for drivers who want more.</p>
+        <h3><a href="services/performance-parts-and-tuning/">Performance work &amp; parts</a></h3><p>Upgrades and performance parts for drivers who want more.</p>
       </article>
-      <article class="svc" data-reveal data-service="Oil change" style="--fx:80%;--fy:28%">
+      <article class="svc" data-reveal data-service="Oil change" data-href="services/quick-oil-change/" style="--fx:80%;--fy:28%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/shop-bays.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-oil" viewBox="0 0 64 64"><path d="M10 30H36L44 36L56 24L58 28L46 46V50H10ZM18 30V22H30V30M20 22V18H28M10 36H4V46H10"/><path class="drop" d="M57 32c3 5 4 6 4 8a3 3 0 0 1-6 0c0-2 1-3 2-8Z" fill="#ffd21a" stroke="none"/></svg>
-        <h3>Quick oil changes</h3><p>Walk in, no appointment needed.</p>
+        <h3><a href="services/quick-oil-change/">Quick oil changes</a></h3><p>Walk in, no appointment needed.</p>
       </article>
-      <article class="svc" data-reveal data-service="Wheel alignment" style="--fx:53%;--fy:69%">
+      <article class="svc" data-reveal data-service="Wheel alignment" data-href="services/wheel-alignment/" style="--fx:53%;--fy:69%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-gle.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-align" viewBox="0 0 64 64"><g class="wl"><path d="M12 12H22V52H12Z"/></g><g class="wr"><path d="M42 12H52V52H42Z"/></g><path class="laser" d="M32 4V60" stroke="#e01b2f" stroke-dasharray="4 4"/><path d="M22 32H42"/></svg>
-        <h3>Wheel alignment</h3><p>Straight steering and even tire wear.</p>
+        <h3><a href="services/wheel-alignment/">Wheel alignment</a></h3><p>Straight steering and even tire wear.</p>
       </article>
-      <article class="svc" data-reveal data-service="Tires or tire repair" style="--fx:56%;--fy:69%">
+      <article class="svc" data-reveal data-service="Tires or tire repair" data-href="services/tires/" style="--fx:56%;--fy:69%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-sclass.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-tire" viewBox="0 0 64 64"><g transform="translate(32 30)"><g class="turn"><circle r="23"/><circle r="23" stroke-width="5" stroke-dasharray="4 5"/><circle r="13"/><path d="M0 -13V13M-13 0H13M-9 -9L9 9M9 -9L-9 9"/></g></g><path class="ground" d="M4 59H60" stroke-dasharray="8 6"/></svg>
-        <h3>New &amp; used tires, repair</h3><p>New tires, quality used tires and flat repair.</p>
+        <h3><a href="services/tires/">New &amp; used tires, repair</a></h3><p>New tires, quality used tires and flat repair.</p>
       </article>
-      <article class="svc" data-reveal data-service="Brakes or brake fluid flush" style="--fx:58%;--fy:64%">
+      <article class="svc" data-reveal data-service="Brakes or brake fluid flush" data-href="services/brake-service/" style="--fx:58%;--fy:64%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-es.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-brake" viewBox="0 0 64 64"><g transform="translate(30 32)"><g class="turn"><circle r="22"/><circle r="8"/><circle r="15" stroke-width="4" stroke-dasharray="3 9"/></g></g><path class="cal" d="M42 13a27 27 0 0 1 0 38l-7-7a17 17 0 0 0 0-24Z" fill="#e01b2f" stroke="#e01b2f"/></svg>
-        <h3>Brakes &amp; fluid flush</h3><p>Pads, rotors and brake fluid so the car stops the way it should.</p>
+        <h3><a href="services/brake-service/">Brakes &amp; fluid flush</a></h3><p>Pads, rotors and brake fluid so the car stops the way it should.</p>
       </article>
-      <article class="svc" data-reveal data-service="Coolant flush" style="--fx:81%;--fy:56%">
+      <article class="svc" data-reveal data-service="Coolant flush" data-href="services/coolant-flush/" style="--fx:81%;--fy:56%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-eclass.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-cool" viewBox="0 0 64 64"><path d="M24 8H34V38a12 12 0 1 1-10 0Z"/><path class="lvl" d="M29 46V20" stroke="#e01b2f" stroke-width="4"/><circle cx="29" cy="48" r="6" fill="#e01b2f" stroke="none"/><path d="M40 14H48M40 22H46M40 30H48"/></svg>
-        <h3>Coolant flush</h3><p>Help your engine hold its temperature through a Texas summer.</p>
+        <h3><a href="services/coolant-flush/">Coolant flush</a></h3><p>Help your engine hold its temperature through a Texas summer.</p>
       </article>
-      <article class="svc" data-reveal data-service="Suspension or steering" style="--fx:49%;--fy:56%">
+      <article class="svc" data-reveal data-service="Suspension or steering" data-href="services/suspension-and-steering/" style="--fx:49%;--fy:56%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-q7.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-spring" viewBox="0 0 64 64"><path class="top" d="M16 8H48"/><path class="coil" d="M20 14L44 20L20 28L44 36L20 44L44 50"/><path d="M16 56H48"/></svg>
-        <h3>Suspension &amp; steering</h3><p>Tie rods, front-end parts and the clunks that come with them.</p>
+        <h3><a href="services/suspension-and-steering/">Suspension &amp; steering</a></h3><p>Tie rods, front-end parts and the clunks that come with them.</p>
       </article>
-      <article class="svc" data-reveal data-service="Body work" style="--fx:30%;--fy:50%">
+      <article class="svc" data-reveal data-service="Body work" data-href="services/body-work/" style="--fx:30%;--fy:50%">
         <span class="svc-media" aria-hidden="true"><img src="assets/img/cars/studio-gls.webp" alt="" width="720" height="480" loading="lazy" decoding="async"><i class="reticle"></i><i class="scan"></i></span>
         <svg class="svc-ico a-spray" viewBox="0 0 64 64"><path d="M8 20H34V32H8ZM18 32L14 54H24L28 32M34 23H40V29H34M14 20V12H26V20"/><g class="spray" stroke="#ffd21a"><path d="M44 26H52M44 20L52 15M44 32L52 37M55 26H60M55 13L59 11M55 39L59 41"/></g></svg>
-        <h3>Body work</h3><p>Dents and damage handled in the same shop as your repairs.</p>
+        <h3><a href="services/body-work/">Body work</a></h3><p>Dents and damage handled in the same shop as your repairs.</p>
       </article>
     </div>
   </div>
@@ -528,7 +529,7 @@
 <footer class="footer">
   <div class="wrap foot-grid">
     <div>
-      <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span><span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span></a>
+      <a class="logo" href="/"><span class="logo-mark" aria-hidden="true"><img src="assets/img/logo.webp" alt="" width="132" height="132"></span><span class="logo-text"><b>KINGZ</b><small>AUTO CARE</small></span></a>
       <p>Auto repair shop in Mesquite, Texas. All makes and models.</p>
       <div class="social" aria-label="Social media">
   <a href="https://www.facebook.com/kingzautocare" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8Z"/></svg></a>
@@ -539,8 +540,8 @@
   <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M4 20l1.2-4A8 8 0 1 1 8 18.8L4 20Z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-.8-.4-1.6-1.2-2-2l.8-1-1-2L9 9Z"/></svg></a>
 </div>
     </div>
-    <div><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#process">Our process</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a><a href="book.html">Book a visit</a><a href="contact.html">Contact page</a></div>
-    <div><h4>Popular services</h4><a href="#services">Engine &amp; transmission</a><a href="#services">Oil change</a><a href="#services">Tires &amp; alignment</a><a href="#services">Brakes</a><a href="#services">German &amp; performance</a></div>
+    <div><h4>Explore</h4><a href="#about">About us</a><a href="services/">All services</a><a href="#process">Our process</a><a href="#reviews">Reviews</a><a href="#faq">FAQs</a><a href="book.html">Book a visit</a><a href="contact.html">Contact page</a></div>
+    <div><h4>Popular services</h4><a href="services/engine-and-transmission-repair/">Engine &amp; transmission</a><a href="services/quick-oil-change/">Oil change</a><a href="services/tires/">Tires</a><a href="services/wheel-alignment/">Wheel alignment</a><a href="services/brake-service/">Brakes</a><a href="services/german-vehicle-service/">German vehicles</a><a href="services/performance-parts-and-tuning/">Performance work</a><a href="services/">All services</a></div>
     <div><h4>Visit</h4><p>5151 Gus Thomasson Rd<br>Mesquite, TX 75150</p><a href="tel:+14692066834">(469) 206-6834</a><a href="https://www.facebook.com/kingzautocare" target="_blank" rel="noopener">Facebook</a><a href="https://www.groupon.com/deals/kingz-auto-care-1" target="_blank" rel="noopener">Groupon deals</a></div>
   </div>
   <div class="wrap foot-base mono"><span>© <span id="year">2026</span> Kingz Auto Care</span><span class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span><a href="#top">Back to top ↑</a></div>
@@ -552,6 +553,6 @@
 </div>
 
 <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="assets/js/main.js" defer></script>
+<script src="assets/js/main.js?v=20261215" defer></script>
 </body>
 </html>

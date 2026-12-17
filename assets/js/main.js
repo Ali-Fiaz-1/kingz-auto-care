@@ -439,7 +439,7 @@
   const proc = $('#process'), stops = $('#stops'), stopItems = $$('li', stops);
   const lane = $('#lane'), procBar = $('#processBar');
   const navLinks = $$('.nav a');
-  const navTargets = navLinks.map(a => $(a.getAttribute('href')));
+  const navTargets = navLinks.map(a => { const h = a.getAttribute('href'); return h.startsWith('#') && h.length > 1 ? $(h) : null; });
   let lastY = scrollY, ticking = false, procStop;
 
   function onScroll() {
@@ -529,7 +529,7 @@
     setTimeout(heroArrive, reduce ? 0 : 450);
   };
   // never hold the loader for a slow picture
-  Promise.all([Promise.race([preload(heroOrder[0]), wait(2500)]), wait(reduce ? 0 : 1250)]).then(start);
+  Promise.all([Promise.race([preload(heroOrder[0]), wait(2500)]), wait(reduce ? 0 : 1650)]).then(start);
 
   /* ---------- Smooth scrolling (optional, desktop) ---------- */
   let lenis = null;
@@ -574,8 +574,8 @@
   $$('.svc').forEach(card => {
     card.tabIndex = 0;
     card.setAttribute('role', 'button');
-    card.setAttribute('aria-label', `Ask about ${card.dataset.service}`);
-    const pick = () => { select.value = card.dataset.service; goTo('#contact'); };
+    card.setAttribute('aria-label', card.dataset.href ? `Read about ${card.dataset.service}` : `Ask about ${card.dataset.service}`);
+    const pick = () => { if (card.dataset.href) { location.href = card.dataset.href; return; } select.value = card.dataset.service; goTo('#contact'); };
     card.addEventListener('click', pick);
     card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
   });

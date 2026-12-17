@@ -137,3 +137,23 @@ New pages: `services.html`, `about.html`, `contact.html`, `book.html`, `privacy.
 - Social icons: Facebook is real; Instagram, YouTube, TikTok, X and WhatsApp are `#` placeholders until the client gives real links.
 - Privacy and Terms are drafts and must be read by the owner (ideally a lawyer) before launch.
 - Deploy now needs: `index.html services.html about.html contact.html book.html privacy.html terms.html thank-you.html 404.html send.php assets`.
+
+## 11. Service pages (added 2026-12-15)
+
+One page per service, all generated from one template. **Do not hand-edit anything in `services/`.**
+
+```
+data/services.json              all service content, keyed by slug (add a service = add one entry)
+data/site.json                  shop facts, hours, car makes, dashboard-light text
+templates/service.html          the ONE page template   (templates/services-index.html = /services/ overview)
+templates/partials/             shared header + footer for the generated pages
+build.mjs                       run:  node build.mjs   -> services/<slug>/index.html, services/index.html, sitemap.xml, assets/js/services-data.js
+assets/css/services.css         styles (reuses the existing tokens/components)   assets/js/services.js   behaviour
+assets/img/services/<slug>/     hero.webp, g1.webp..g4.webp   (missing ones get a "PHOTO NEEDED" placeholder .svg; the build lists them)
+```
+
+- **Add a service:** copy an entry in `data/services.json` (new slug), add its photos, run `node build.mjs`. The overview, footer links, symptom checker, sitemap and the `book.html?service=<slug>` pre-select all pick it up. `bookValue` must match an option in the booking form select (see `SERVICES` in `tools/build.js`), or add a new option there and re-run `node tools/build.js`.
+- **Launch switch:** `NOINDEX = true` at the top of `build.mjs` (also `SITE_URL`). While true every service page is noindex, nofollow and `sitemap.xml` is empty. At launch: set it to false, set the real domain, remove the noindex line from `index.html` and `tools/build.js`, rebuild.
+- `services.html` is now a redirect to `/services/` (written by `tools/build.js`). Generated pages use root-absolute paths (`/assets/...`), which work on a domain root such as Hostinger.
+- Deploy now also needs: `services/ sitemap.xml` (plus `assets/`, already included).
+- Photos: no stock photos are in yet. See `assets/img/services/credits.txt` once they are added; commercial-use sources only, no other shop's logo or readable signage.
